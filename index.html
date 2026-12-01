@@ -65,7 +65,6 @@ a{color:#D8B48A}a:hover{color:#F1DDC3}
 .jw-opt{transition:transform .3s,border-color .3s,background-color .3s}
 .jw-opt:hover{transform:translateY(-4px);border-color:#D8B48A !important}
 .jw-reels::-webkit-scrollbar{height:6px}.jw-reels::-webkit-scrollbar-thumb{background:#3A3540;border-radius:9px}
-@supports (animation-timeline: view()){.jw-reveal{animation:jw-rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
 .jw-skip{position:absolute;top:-80px;right:16px;z-index:100;background:#F1DDC3;color:#0E0D10;padding:12px 20px;border-radius:12px;font-weight:700;text-decoration:none}
 .jw-skip:focus{top:12px;color:#0E0D10}
 :focus-visible{outline:3px solid #F1DDC3;outline-offset:3px}
@@ -76,6 +75,22 @@ a{color:#D8B48A}a:hover{color:#F1DDC3}
 .jw-readable,.jw-readable *{font-family:Arial,Helvetica,sans-serif !important;letter-spacing:.01em}
 .jw-still *,.jw-still *::before,.jw-still *::after{animation:none !important;transition:none !important}
 .jw-still .jw-dive{display:none}
+.jw-burger{display:none}
+@media (max-width: 860px){
+.jw-hdr{flex-wrap:nowrap !important;padding:10px 14px !important;gap:10px !important}
+.jw-logo{height:48px !important;width:48px !important}
+.jw-nav{display:none !important}
+.jw-nav.jw-open{display:flex !important;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0 !important;background:#0E0D10;padding:8px 20px 18px;border-bottom:1px solid rgba(216,180,138,.3);font-size:19px !important}
+.jw-nav.jw-open a{padding:14px 0 !important;border-bottom:1px solid #2B2830}
+.jw-burger{display:flex !important}
+.jw-phone-txt{display:none}
+.jw-phone{padding:0 !important;width:46px;height:46px;justify-content:center}
+.jw-hero{height:calc(100svh - 68px) !important;min-height:520px}
+.jw-fab{width:50px !important;height:50px !important;left:14px !important}
+.jw-fab-wa{bottom:78px !important}
+.jw-fab-call{bottom:16px !important}
+.jw-fab-a11y{width:50px !important;height:50px !important;right:14px !important;bottom:16px !important}
+}
 @media (prefers-reduced-motion: reduce){.jw-dive{display:none}.jw-rise,.jw-reveal,.jw-gold,.jw-spin,.jw-float,.jw-float2,.jw-marquee,.jw-marquee-r,.jw-settle,.jw-shade,.jw-after,.jw-after2,.jw-letters,.jw-pulse,.jw-glow{animation:none !important}}
 </style>
 </head>
@@ -85,10 +100,10 @@ a{color:#D8B48A}a:hover{color:#F1DDC3}
 <div dir="{{ dir }}" lang="{{ lang }}" class="{{ rootClass }}" ref="{{ setRoot }}" style="background: #0E0D10; color: #F4EFE9; font-family: Heebo, 'Segoe UI', Arial, sans-serif; min-height: 100vh; overflow-x: hidden; position: relative; zoom: {{ zoom }}">
   <a href="#story" class="jw-skip">{{ t.skip }}</a>
 
-  <header style="position: sticky; top: 0; z-index: 20; background: rgba(14,13,16,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(216,180,138,.18)">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px">
-      <a href="#top" aria-label="{{ t.aTop }}" style="display: block; line-height: 0"><img src="assets/logo-small.webp" alt="Jo-wigs" style="height: 64px; width: 64px; display: block"></a>
-      <nav aria-label="{{ t.aNav }}" style="display: flex; flex-wrap: wrap; gap: 26px; font-size: 16px">
+  <header class="jw-header" style="position: sticky; top: 0; z-index: 20; background: rgba(14,13,16,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(216,180,138,.18)">
+    <div class="jw-hdr" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px">
+      <a href="#top" aria-label="{{ t.aTop }}" style="display: block; line-height: 0"><img src="assets/logo-small.webp" alt="Jo-wigs" class="jw-logo" style="height: 64px; width: 64px; display: block"></a>
+      <nav aria-label="{{ t.aNav }}" id="jw-menu" class="jw-nav {{ navCls }}" onClick="{{ closeMenu }}" style="display: flex; flex-wrap: wrap; gap: 26px; font-size: 16px">
         <a href="#collection" style="color: #D9D2CA; text-decoration: none; padding: 12px 0">{{ t.navCol }}</a>
         <a href="#finder" style="color: #D9D2CA; text-decoration: none; padding: 12px 0">{{ t.navFind }}</a>
         <a href="#videos" style="color: #D9D2CA; text-decoration: none; padding: 12px 0">{{ t.navVid }}</a>
@@ -97,19 +112,22 @@ a{color:#D8B48A}a:hover{color:#F1DDC3}
       </nav>
       <div style="display: flex; align-items: center; gap: 10px">
         <button type="button" onClick="{{ toggleLang }}" aria-label="{{ t.langAria }}" class="jw-btn" style="font-family: Heebo, Arial, sans-serif; cursor: pointer; min-width: 48px; min-height: 46px; border-radius: 999px; border: 1px solid rgba(216,180,138,.55); background: transparent; color: #F1DDC3; font-weight: 700; font-size: 15px; letter-spacing: 1px">{{ t.langBtn }}</button>
-        <a href="tel:+972532737885" class="jw-btn" style="background: linear-gradient(135deg, #F1DDC3, #C99E6E); color: #0E0D10; text-decoration: none; font-weight: 700; padding: 12px 26px; border-radius: 999px; font-size: 16px"><span dir="ltr">053-273-7885</span></a>
+        <a href="tel:+972532737885" aria-label="{{ t.aCall }}" class="jw-btn jw-phone" style="display: flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #F1DDC3, #C99E6E); color: #0E0D10; text-decoration: none; font-weight: 700; padding: 12px 24px; border-radius: 999px; font-size: 16px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E0D10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><span dir="ltr" class="jw-phone-txt">053-273-7885</span></a>
+        <button type="button" onClick="{{ toggleMenu }}" aria-label="{{ menuLabel }}" aria-expanded="{{ menuExpanded }}" aria-controls="jw-menu" class="jw-burger" style="width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(216,180,138,.55); background: transparent; cursor: pointer; align-items: center; justify-content: center">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F1DDC3" stroke-width="2" stroke-linecap="round"><path d="{{ burgerPath }}"></path></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <section id="top" style="position: relative; height: clamp(620px, 64vw, 900px); overflow: hidden; background: #0E0D10">
+  <section id="top" class="jw-hero" style="position: relative; height: clamp(620px, 64vw, 900px); overflow: hidden; background: #0E0D10">
     <div class="jw-settle" style="position: absolute; inset: 0">
       <video src="assets/hero-bg.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true" style="position: absolute; inset: -60px; width: calc(100% + 120px); height: calc(100% + 120px); object-fit: cover; display: block; filter: blur(34px) brightness(.45) saturate(1.1)"></video>
       <video src="assets/hero.mp4" autoplay muted loop playsinline preload="auto" aria-label="{{ t.aHeroVid }}" style="position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%); height: 100%; width: auto; max-width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%)"></video>
     </div>
     <div aria-hidden="true" class="jw-shade" style="position: absolute; inset: 0; background: linear-gradient(to top, #0E0D10 0%, rgba(14,13,16,.55) 30%, rgba(14,13,16,.1) 60%, rgba(14,13,16,.35) 100%); pointer-events: none"></div>
     <div aria-hidden="true" class="jw-dive" style="position: absolute; inset: 0; background: #0E0D10; mix-blend-mode: multiply; display: flex; align-items: center; justify-content: center; pointer-events: none">
-      <span dir="ltr" class="jw-letters" style="font-family: 'Playfair Display', 'Frank Ruhl Libre', Georgia, serif; font-weight: 900; font-size: clamp(96px, 20vw, 330px); line-height: .9; letter-spacing: -.02em; color: #FFFFFF; white-space: nowrap">JO-WIGS</span>
+      <span dir="ltr" class="jw-letters" style="font-family: 'Playfair Display', 'Frank Ruhl Libre', Georgia, serif; font-weight: 900; font-size: clamp(52px, 18vw, 330px); line-height: .9; letter-spacing: -.02em; color: #FFFFFF; white-space: nowrap">JO-WIGS</span>
     </div>
     <div style="position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 26px; padding: 0 24px 64px; text-align: center">
       <h1 class="jw-after" style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(40px, 6vw, 88px); line-height: 1.02; text-shadow: 0 6px 40px rgba(0,0,0,.7)">{{ t.h1a }} <span class="jw-gold" style="font-weight: 700">{{ t.h1b }}</span></h1>
@@ -460,14 +478,14 @@ a{color:#D8B48A}a:hover{color:#F1DDC3}
     <p style="max-width: 1240px; margin: 36px auto 0; padding-top: 22px; border-top: 1px solid #2B2830; color: #9A939E; font-size: 14px">{{ t.fRights }}</p>
   </footer>
 
-  <a href="https://wa.me/972532737885" aria-label="{{ t.aWa }}" class="jw-btn" style="position: fixed; bottom: 94px; left: 22px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: #25D366; box-shadow: 0 12px 28px -10px rgba(0,0,0,.6)">
+  <a href="https://wa.me/972532737885" aria-label="{{ t.aWa }}" class="jw-btn jw-fab jw-fab-wa" style="position: fixed; bottom: 94px; left: 22px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: #25D366; box-shadow: 0 12px 28px -10px rgba(0,0,0,.6)">
     <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.6z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 .8a4 4 0 0 1-2.3-2.3l.8-1-1-2z"></path></svg>
   </a>
-  <a href="tel:+972532737885" aria-label="{{ t.aCall }}" class="jw-pulse" style="position: fixed; bottom: 22px; left: 22px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #F1DDC3, #C99E6E)">
+  <a href="tel:+972532737885" aria-label="{{ t.aCall }}" class="jw-pulse jw-fab jw-fab-call" style="position: fixed; bottom: 22px; left: 22px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #F1DDC3, #C99E6E)">
     <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E0D10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>
   </a>
 
-  <button type="button" onClick="{{ toggleA11y }}" aria-label="{{ t.a11yOpen }}" aria-expanded="{{ a11yExpanded }}" class="jw-btn" style="position: fixed; bottom: 22px; right: 22px; z-index: 40; width: 60px; height: 60px; border-radius: 50%; border: 2px solid #F1DDC3; background: #1F4E8C; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 28px -10px rgba(0,0,0,.7)">
+  <button type="button" onClick="{{ toggleA11y }}" aria-label="{{ t.a11yOpen }}" aria-expanded="{{ a11yExpanded }}" class="jw-btn jw-fab-a11y" style="position: fixed; bottom: 22px; right: 22px; z-index: 40; width: 60px; height: 60px; border-radius: 50%; border: 2px solid #F1DDC3; background: #1F4E8C; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 28px -10px rgba(0,0,0,.7)">
     <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.2" r="1.8"></circle><path d="M5 8l7 1.5L19 8"></path><path d="M12 9.5v5"></path><path d="M12 14.5l-3.5 6"></path><path d="M12 14.5l3.5 6"></path></svg>
   </button>
   <sc-if value="{{ a11yOpen }}" hint-placeholder-val="{{ false }}">
@@ -600,7 +618,7 @@ a{color:#D8B48A}a:hover{color:#F1DDC3}
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { cat: 'all', step: 0, tone: null, fName: '', fShade: '', fMsg: '', brushed: false, pos: 50, tint: 'caramel', lang: 'he', a11yOpen: false, stmtOpen: false, zoom: 1, hc: false, gray: false, links: false, readable: false, still: false, ang: 0, angTouched: false };
+    this.state = { cat: 'all', step: 0, tone: null, fName: '', fShade: '', fMsg: '', brushed: false, pos: 50, tint: 'caramel', lang: 'he', a11yOpen: false, stmtOpen: false, zoom: 1, hc: false, gray: false, links: false, readable: false, still: false, ang: 0, angTouched: false, menuOpen: false };
     this.setRoot = (el) => { this.rootEl = el; };
     this.setCanvas = (el) => {
       if (el && el !== this.cv) { this.stopBrush(); this.cv = el; this.startBrush(); }
@@ -833,6 +851,12 @@ class Component extends DCLogic {
       back: () => this.setState({ step: step - 1 }),
       restart: () => this.setState({ step: 1, tone: null, style: null }),
       reels: reels,
+      navCls: st.menuOpen ? 'jw-open' : '',
+      menuLabel: EN ? (st.menuOpen ? 'Close menu' : 'Menu') : (st.menuOpen ? 'סגירת תפריט' : 'תפריט'),
+      menuExpanded: st.menuOpen ? 'true' : 'false',
+      burgerPath: st.menuOpen ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16',
+      toggleMenu: () => this.setState({ menuOpen: !st.menuOpen }),
+      closeMenu: (e) => { if (e && e.target && e.target.closest && e.target.closest('a')) this.setState({ menuOpen: false }); },
       a: EN ? { eyebrow: 'From every angle', h1: 'See it', h2: 'from every side', p: 'Drag across the photo or tap an angle, and see how the wig falls from the front, the side and the back.', groupAria: 'Choose an angle', rangeAria: 'Drag to turn the model', drag: 'Drag to turn' }
             : { eyebrow: 'מכל זווית', h1: 'רואות אותה', h2: 'מכל כיוון', p: 'גררי על התמונה או לחצי על זווית, וראי איך הפאה נופלת מקדימה, מהצד ומאחור.', groupAria: 'בחירת זווית', rangeAria: 'גררי כדי לסובב את הדוגמנית', drag: 'גררי כדי לסובב' },
       angImgs: angList.map((g, i) => ({ src: g.src, alt: (EN ? 'Model wearing the wig, ' : 'דוגמנית עם הפאה, ') + g[L], op: i === st.ang ? '1' : '0', sc: i === st.ang ? '1' : '1.04' })),
