@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jo-wigs | פאות בהתאמה אישית · איכות שמרגישה טבעית</title>
+<meta name="description" content="Jo-wigs — פאות איכותיות בהתאמה אישית, עד 5,000 ₪. ייעוץ אישי בטלפון, החזרה תוך 14 יום. 053-273-7885">
+<meta property="og:title" content="Jo-wigs | איכות שמרגישה טבעית">
+<meta property="og:description" content="פאות בהתאמה אישית, ייעוץ אישי בטלפון, עד 5,000 ₪.">
+<meta property="og:image" content="assets/logo.webp">
+<meta name="theme-color" content="#0E0D10">
+<link rel="icon" href="assets/logo-small.webp" type="image/webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&amp;family=Playfair+Display:wght@900&amp;family=Bellefair&amp;family=Frank+Ruhl+Libre:wght@300;400;500;700;900&amp;family=Heebo:wght@300;400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#0E0D10}
+html{scroll-behavior:smooth}
+a{color:#D8B48A}a:hover{color:#F1DDC3}
+@keyframes jw-rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes jw-shimmer{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+@keyframes jw-spin{to{transform:rotate(360deg)}}
+@keyframes jw-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes jw-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes jw-pulse{0%{box-shadow:0 0 0 0 rgba(216,180,138,.55)}70%{box-shadow:0 0 0 18px rgba(216,180,138,0)}100%{box-shadow:0 0 0 0 rgba(216,180,138,0)}}
+@keyframes jw-marquee-r{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.jw-marquee-r{animation:jw-marquee-r 60s linear infinite}
+.jw-slow{animation-duration:70s}
+.jw-field:focus{outline:2px solid #D8B48A;outline-offset:2px;border-color:#D8B48A !important}
+@keyframes jw-curtain{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+.jw-curtain{animation:jw-curtain 1.4s cubic-bezier(.7,0,.2,1) both}
+@keyframes jw-kb{from{transform:scale(1.15)}to{transform:scale(1)}}
+.jw-kb{animation:jw-kb 14s ease-out both}
+.jw-kb2{animation:jw-kb 18s ease-out both}
+@keyframes jw-scroll{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.jw-scroll{animation:jw-scroll 2.2s ease-in-out infinite}
+@media (max-width: 700px){.jw-tri-side{display:none}}
+@keyframes jw-letters{0%{color:#000000}100%{color:#FFFFFF}}
+.jw-letters{animation:jw-letters 2.4s ease-out .3s both}
+@keyframes jw-dive{0%{transform:scale(1);opacity:1}48%{transform:scale(1.06);opacity:1;animation-timing-function:cubic-bezier(.55,0,.35,1)}92%{opacity:1}100%{transform:scale(30);opacity:0;visibility:hidden}}
+.jw-dive{transform-origin:50% 52%;animation:jw-dive 8s linear .3s both}
+@keyframes jw-settle{0%,50%{transform:scale(1.3)}100%{transform:scale(1)}}
+.jw-settle{animation:jw-settle 11s cubic-bezier(.3,0,.2,1) both}
+@keyframes jw-shadein{0%,80%{opacity:0}100%{opacity:1}}
+.jw-shade{animation:jw-shadein 9s ease both}
+@keyframes jw-after{0%,84%{opacity:0;transform:translateY(30px);filter:blur(10px)}100%{opacity:1;transform:none;filter:none}}
+.jw-after{animation:jw-after 10s cubic-bezier(.2,.7,.2,1) both}
+.jw-after2{animation:jw-after 11s cubic-bezier(.2,.7,.2,1) both, jw-pulse 2.4s ease-out 11s infinite}
+@keyframes jw-glow{0%,100%{opacity:.55}50%{opacity:1}}
+.jw-rise{animation:jw-rise .9s cubic-bezier(.2,.7,.2,1) both}
+.jw-d1{animation-delay:.12s}.jw-d2{animation-delay:.24s}.jw-d3{animation-delay:.36s}.jw-d4{animation-delay:.5s}
+.jw-gold{background:linear-gradient(100deg,#B98E5E 0%,#F6E3C8 25%,#D8B48A 50%,#F6E3C8 75%,#B98E5E 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:jw-shimmer 6s linear infinite}
+.jw-spin{animation:jw-spin 40s linear infinite}
+.jw-float{animation:jw-float 6s ease-in-out infinite}
+.jw-float2{animation:jw-float 7s ease-in-out 1.5s infinite}
+.jw-marquee{animation:jw-marquee 38s linear infinite}
+.jw-pulse{animation:jw-pulse 2.4s ease-out infinite}
+.jw-glow{animation:jw-glow 5s ease-in-out infinite}
+.jw-card{transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s,box-shadow .5s}
+.jw-card:hover{transform:translateY(-8px);border-color:#D8B48A !important;box-shadow:0 24px 60px -20px rgba(216,180,138,.35)}
+.jw-card img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.jw-card:hover img{transform:scale(1.07)}
+.jw-reel{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.jw-reel:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 0 0 2px #D8B48A,0 30px 60px -25px rgba(216,180,138,.5)}
+.jw-btn{transition:transform .3s,box-shadow .3s,background-color .3s}
+.jw-btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(216,180,138,.6)}
+.jw-opt{transition:transform .3s,border-color .3s,background-color .3s}
+.jw-opt:hover{transform:translateY(-4px);border-color:#D8B48A !important}
+.jw-reels::-webkit-scrollbar{height:6px}.jw-reels::-webkit-scrollbar-thumb{background:#3A3540;border-radius:9px}
+@supports (animation-timeline: view()){.jw-reveal{animation:jw-rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+.jw-skip{position:absolute;top:-80px;right:16px;z-index:100;background:#F1DDC3;color:#0E0D10;padding:12px 20px;border-radius:12px;font-weight:700;text-decoration:none}
+.jw-skip:focus{top:12px;color:#0E0D10}
+:focus-visible{outline:3px solid #F1DDC3;outline-offset:3px}
+.jw-hc section,.jw-hc header,.jw-hc footer,.jw-hc > div[aria-hidden]{filter:contrast(1.4) brightness(1.1)}
+.jw-gray section,.jw-gray header,.jw-gray footer,.jw-gray > div[aria-hidden]{filter:grayscale(1)}
+.jw-hc.jw-gray section,.jw-hc.jw-gray header,.jw-hc.jw-gray footer{filter:grayscale(1) contrast(1.4) brightness(1.1)}
+.jw-links a,.jw-links button{outline:2px dashed #FFD54A !important;outline-offset:3px;text-decoration:underline !important}
+.jw-readable,.jw-readable *{font-family:Arial,Helvetica,sans-serif !important;letter-spacing:.01em}
+.jw-still *,.jw-still *::before,.jw-still *::after{animation:none !important;transition:none !important}
+.jw-still .jw-dive{display:none}
+@media (prefers-reduced-motion: reduce){.jw-dive{display:none}.jw-rise,.jw-reveal,.jw-gold,.jw-spin,.jw-float,.jw-float2,.jw-marquee,.jw-marquee-r,.jw-settle,.jw-shade,.jw-after,.jw-after2,.jw-letters,.jw-pulse,.jw-glow{animation:none !important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div dir="{{ dir }}" lang="{{ lang }}" class="{{ rootClass }}" ref="{{ setRoot }}" style="background: #0E0D10; color: #F4EFE9; font-family: Heebo, 'Segoe UI', Arial, sans-serif; min-height: 100vh; overflow-x: hidden; position: relative; zoom: {{ zoom }}">
+  <a href="#story" class="jw-skip">{{ t.skip }}</a>
+
+  <header style="position: sticky; top: 0; z-index: 20; background: rgba(14,13,16,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(216,180,138,.18)">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px">
+      <a href="#top" aria-label="{{ t.aTop }}" style="display: block; line-height: 0"><img src="assets/logo-small.webp" alt="Jo-wigs" style="height: 64px; width: 64px; display: block"></a>
+      <nav aria-label="{{ t.aNav }}" style="display: flex; flex-wrap: wrap; gap: 26px; font-size: 16px">
+        <a href="#collection" style="color: #D9D2CA; text-decoration: none; padding: 12px 0">{{ t.navCol }}</a>
+        <a href="#finder" style="color: #D9D2CA; text-decoration: none; padding: 12px 0">{{ t.navFind }}</a>
+        <a href="#videos" style="color: #D9D2CA; text-decoration: none; padding: 12px 0">{{ t.navVid }}</a>
+        <a href="#how" style="color: #D9D2CA; text-decoration: none; padding: 12px 0">{{ t.navHow }}</a>
+        <a href="#lead" style="color: #D9D2CA; text-decoration: none; padding: 12px 0">{{ t.navContact }}</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 10px">
+        <button type="button" onClick="{{ toggleLang }}" aria-label="{{ t.langAria }}" class="jw-btn" style="font-family: Heebo, Arial, sans-serif; cursor: pointer; min-width: 48px; min-height: 46px; border-radius: 999px; border: 1px solid rgba(216,180,138,.55); background: transparent; color: #F1DDC3; font-weight: 700; font-size: 15px; letter-spacing: 1px">{{ t.langBtn }}</button>
+        <a href="tel:+972532737885" class="jw-btn" style="background: linear-gradient(135deg, #F1DDC3, #C99E6E); color: #0E0D10; text-decoration: none; font-weight: 700; padding: 12px 26px; border-radius: 999px; font-size: 16px"><span dir="ltr">053-273-7885</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section id="top" style="position: relative; height: clamp(620px, 64vw, 900px); overflow: hidden; background: #0E0D10">
+    <div class="jw-settle" style="position: absolute; inset: 0">
+      <video src="assets/hero-bg.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true" style="position: absolute; inset: -60px; width: calc(100% + 120px); height: calc(100% + 120px); object-fit: cover; display: block; filter: blur(34px) brightness(.45) saturate(1.1)"></video>
+      <video src="assets/hero.mp4" autoplay muted loop playsinline preload="auto" aria-label="{{ t.aHeroVid }}" style="position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%); height: 100%; width: auto; max-width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%)"></video>
+    </div>
+    <div aria-hidden="true" class="jw-shade" style="position: absolute; inset: 0; background: linear-gradient(to top, #0E0D10 0%, rgba(14,13,16,.55) 30%, rgba(14,13,16,.1) 60%, rgba(14,13,16,.35) 100%); pointer-events: none"></div>
+    <div aria-hidden="true" class="jw-dive" style="position: absolute; inset: 0; background: #0E0D10; mix-blend-mode: multiply; display: flex; align-items: center; justify-content: center; pointer-events: none">
+      <span dir="ltr" class="jw-letters" style="font-family: 'Playfair Display', 'Frank Ruhl Libre', Georgia, serif; font-weight: 900; font-size: clamp(96px, 20vw, 330px); line-height: .9; letter-spacing: -.02em; color: #FFFFFF; white-space: nowrap">JO-WIGS</span>
+    </div>
+    <div style="position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 26px; padding: 0 24px 64px; text-align: center">
+      <h1 class="jw-after" style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(40px, 6vw, 88px); line-height: 1.02; text-shadow: 0 6px 40px rgba(0,0,0,.7)">{{ t.h1a }} <span class="jw-gold" style="font-weight: 700">{{ t.h1b }}</span></h1>
+      <a href="tel:+972532737885" class="jw-btn jw-after2" style="background: linear-gradient(135deg, #F1DDC3, #C99E6E); color: #0E0D10; text-decoration: none; font-weight: 700; padding: 18px 44px; border-radius: 999px; font-size: 19px">{{ t.callNow }}</a>
+    </div>
+  </section>
+
+  <div aria-hidden="true" dir="ltr" style="overflow: hidden; border-top: 1px solid rgba(216,180,138,.25); border-bottom: 1px solid rgba(216,180,138,.25); background: #131116; padding: 18px 0">
+    <div class="jw-marquee" style="display: flex; width: max-content; gap: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 24px; color: #E9DCCB; white-space: nowrap">
+      <span style="padding: 0 28px">{{ t.marquee }}</span>
+      <span style="padding: 0 28px">{{ t.marquee }}</span>
+    </div>
+  </div>
+
+  <section id="story" style="padding: 110px 24px 20px">
+    <div class="jw-reveal" style="max-width: 1040px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+      <div style="flex: 1 1 300px; display: flex; justify-content: center">
+        <div class="jw-float" style="position: relative; width: min(360px, 90%); aspect-ratio: 1 / 1; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 120px -20px rgba(216,180,138,.35)">
+          <img src="assets/logo.webp" alt="" style="width: 100%; height: auto; display: block">
+        </div>
+      </div>
+      <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 18px">
+        <p style="margin: 0; color: #D8B48A; font-size: 15px; letter-spacing: 4px">{{ t.stEyebrow }}</p>
+        <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(34px, 4vw, 50px); line-height: 1.15">{{ t.stH1 }} <span class="jw-gold" style="font-weight: 700">{{ t.stH2 }}</span></h2>
+        <p style="margin: 0; font-size: 19px; line-height: 1.85; color: #C9C1B9">{{ t.stP1 }}</p>
+        <p style="margin: 0; font-size: 19px; line-height: 1.85; color: #C9C1B9">{{ t.stP2 }}</p>
+        <p style="margin: 6px 0 0; font-family: 'Amatic SC', 'Frank Ruhl Libre', serif; font-size: 46px; font-weight: 700; color: #E9CBA4; line-height: 1">{{ t.sign }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="angles" style="padding: 100px 24px 30px">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+      <div class="jw-reveal" style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 18px">
+        <p style="margin: 0; color: #D8B48A; font-size: 15px; letter-spacing: 4px">{{ a.eyebrow }}</p>
+        <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(36px, 4.4vw, 58px); line-height: 1.08">{{ a.h1 }}<br><span class="jw-gold" style="font-weight: 700">{{ a.h2 }}</span></h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.75; color: #C9C1B9">{{ a.p }}</p>
+        <div role="group" aria-label="{{ a.groupAria }}" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px">
+          <sc-for list="{{ angBtns }}" as="b" hint-placeholder-count="4">
+            <button type="button" onClick="{{ b.pick }}" aria-pressed="{{ b.pressed }}" class="jw-opt" style="font-family: Heebo, Arial, sans-serif; cursor: pointer; min-height: 46px; padding: 10px 20px; border-radius: 999px; border: 1px solid {{ b.border }}; background: {{ b.bg }}; color: {{ b.fg }}; font-size: 15px; font-weight: 500">{{ b.label }}</button>
+          </sc-for>
+        </div>
+      </div>
+      <div class="jw-reveal" style="flex: 1 1 380px; display: flex; flex-direction: column; align-items: center; gap: 16px">
+        <div dir="ltr" style="position: relative; width: min(440px, 100%); aspect-ratio: 3 / 4; border-radius: 220px 220px 30px 30px; overflow: hidden; background: #E9E7E8; border: 1px solid rgba(216,180,138,.5); box-shadow: 0 40px 100px -40px rgba(0,0,0,.95), 0 0 0 10px rgba(216,180,138,.06); touch-action: pan-y">
+          <sc-for list="{{ angImgs }}" as="g" hint-placeholder-count="4">
+            <img src="{{ g.src }}" alt="{{ g.alt }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; opacity: {{ g.op }}; transform: scale({{ g.sc }}); transition: opacity .7s ease, transform 1.2s cubic-bezier(.2,.7,.2,1)">
+          </sc-for>
+          <input type="range" min="0" max="99" value="{{ angVal }}" onInput="{{ setAng }}" onChange="{{ setAng }}" aria-label="{{ a.rangeAria }}" aria-valuetext="{{ angLabel }}" style="position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize">
+        </div>
+        <p aria-hidden="true" style="margin: 0; display: flex; align-items: center; gap: 10px; color: #B8B0A8; font-size: 15px"><span style="color: #D8B48A">⟷</span>{{ a.drag }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection" style="padding: 104px 24px">
+    <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <div class="jw-reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <p style="margin: 0; color: #D8B48A; font-size: 15px; letter-spacing: 4px">{{ t.navCol }}</p>
+          <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.1">{{ t.colH1 }} <span class="jw-gold" style="font-weight: 700">{{ t.colH2 }}</span></h2>
+        </div>
+        <div role="group" aria-label="{{ t.aFilter }}" style="display: flex; flex-wrap: wrap; gap: 8px; padding: 6px; border: 1px solid #2B2830; border-radius: 999px; background: #141217">
+          <sc-for list="{{ chips }}" as="c" hint-placeholder-count="4">
+            <button type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.pressed }}" style="font-family: Heebo, Arial, sans-serif; font-size: 16px; padding: 10px 22px; min-height: 44px; border-radius: 999px; cursor: pointer; border: 0; background: {{ c.bg }}; color: {{ c.fg }}; font-weight: 500; transition: background-color .3s">{{ c.label }}</button>
+          </sc-for>
+        </div>
+      </div>
+      <sc-if value="{{ hasFeatured }}" hint-placeholder-val="{{ true }}">
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 22px">
+        <sc-for list="{{ featured }}" as="item" hint-placeholder-count="5">
+          <article class="jw-card jw-reveal" style="background: #17151A; border: 1px solid #2B2830; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+            <div style="position: relative; overflow: hidden; height: 340px; background: #221F26">
+              <img src="{{ item.img }}" alt="{{ item.alt }}" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block">
+              <span dir="ltr" style="position: absolute; top: 14px; right: 14px; background: rgba(14,13,16,.75); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #F1DDC3; font-size: 13px; letter-spacing: 1px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(216,180,138,.4)">{{ item.code }}</span>
+            </div>
+            <div style="padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 12px">
+              <h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 25px">{{ item.name }}</h3>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px">
+                <span style="font-size: 16px; color: #C9C1B9">{{ t.price }}</span>
+                <a href="#contact" style="color: #D8B48A; text-decoration: none; font-size: 15px; font-weight: 500; padding: 10px 0">{{ t.orderArrow }}</a>
+              </div>
+            </div>
+          </article>
+        </sc-for>
+      </div>
+      </sc-if>
+      <div id="shades" style="display: flex; flex-direction: column; gap: 22px; margin-top: 30px">
+        <div style="display: flex; align-items: center; gap: 18px">
+          <h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 400; font-size: 32px; white-space: nowrap">{{ t.allShades }}</h3>
+          <span aria-hidden="true" style="flex: 1; height: 1px; background: linear-gradient(to left, rgba(216,180,138,.5), rgba(216,180,138,0))"></span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 16px">
+          <sc-for list="{{ swatches }}" as="w" hint-placeholder-count="10">
+            <a href="#contact" aria-label="{{ w.alt }}" class="jw-card" style="display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #F4EFE9; padding: 8px 8px 12px; border: 1px solid #2B2830; border-radius: 20px; background: #141217; overflow: hidden">
+              <span style="display: block; border-radius: 14px; overflow: hidden; background: #221F26"><img src="{{ w.img }}" alt="" style="width: 100%; aspect-ratio: 116 / 154; object-fit: cover; display: block"></span>
+              <span style="font-size: 15px; padding: 0 4px">{{ w.name }}</span>
+              <span dir="ltr" style="font-size: 13px; color: #D8B48A; padding: 0 4px; text-align: right">{{ w.code }}</span>
+            </a>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="finder" style="padding: 104px 24px; background: #131116; position: relative; overflow: hidden">
+    <div aria-hidden="true" class="jw-glow" style="position: absolute; bottom: -200px; right: -160px; width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle, rgba(216,180,138,.16), rgba(216,180,138,0) 65%); pointer-events: none"></div>
+    <div style="position: relative; max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px; align-items: center; text-align: center">
+      <div class="jw-reveal" style="display: flex; flex-direction: column; gap: 12px; align-items: center">
+        <p style="margin: 0; color: #D8B48A; font-size: 15px; letter-spacing: 4px">{{ t.qEyebrow }}</p>
+        <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(36px, 4.4vw, 58px); line-height: 1.1">{{ t.qH1 }} <span class="jw-gold" style="font-weight: 700">{{ t.qH2 }}</span></h2>
+      </div>
+      <div style="width: 100%; display: flex; justify-content: center; gap: 10px" aria-hidden="true">
+        <sc-for list="{{ dots }}" as="d" hint-placeholder-count="3">
+          <span style="height: 6px; border-radius: 9px; width: {{ d.w }}; background: {{ d.bg }}; transition: all .4s"></span>
+        </sc-for>
+      </div>
+
+      <sc-if value="{{ stepIntro }}" hint-placeholder-val="{{ true }}">
+        <div style="display: flex; flex-direction: column; gap: 24px; align-items: center">
+          <p style="margin: 0; font-size: 20px; line-height: 1.7; color: #C9C1B9; max-width: 560px">{{ t.qIntro }}</p>
+          <button type="button" onClick="{{ start }}" class="jw-btn jw-pulse" style="font-family: Heebo, Arial, sans-serif; background: linear-gradient(135deg, #F1DDC3, #C99E6E); color: #0E0D10; border: 0; cursor: pointer; font-weight: 700; padding: 18px 40px; border-radius: 999px; font-size: 18px">{{ t.qStart }}</button>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ stepQ }}" hint-placeholder-val="{{ false }}">
+        <div style="width: 100%; display: flex; flex-direction: column; gap: 26px; align-items: center">
+          <h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 30px">{{ qTitle }}</h3>
+          <div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px">
+            <sc-for list="{{ options }}" as="o" hint-placeholder-count="3">
+              <button type="button" onClick="{{ o.pick }}" class="jw-opt" style="font-family: Heebo, Arial, sans-serif; cursor: pointer; background: #1A181E; color: #F4EFE9; border: 1px solid #2B2830; border-radius: 24px; padding: 26px 20px; display: flex; flex-direction: column; align-items: center; gap: 14px">
+                <span aria-hidden="true" style="width: 72px; height: 72px; border-radius: 50%; background: {{ o.swatch }}; box-shadow: 0 0 0 4px #0E0D10, 0 0 0 5px rgba(216,180,138,.5)"></span>
+                <span style="font-size: 20px; font-weight: 500">{{ o.label }}</span>
+                <span style="font-size: 14px; color: #B8B0A8">{{ o.hint }}</span>
+              </button>
+            </sc-for>
+          </div>
+          <button type="button" onClick="{{ back }}" style="font-family: Heebo, Arial, sans-serif; background: none; border: 0; color: #B8B0A8; cursor: pointer; font-size: 15px; padding: 12px">{{ t.qBack }}</button>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ stepResult }}" hint-placeholder-val="{{ false }}">
+        <div style="width: 100%; display: flex; flex-direction: column; gap: 28px; align-items: center">
+          <h3 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 30px">{{ t.qResults }}</h3>
+          <div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 220px)); justify-content: center; gap: 20px">
+            <sc-for list="{{ results }}" as="r" hint-placeholder-count="3">
+              <a href="#contact" class="jw-card" style="text-decoration: none; color: #F4EFE9; background: #1A181E; border: 1px solid #2B2830; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+                <span style="display: block; overflow: hidden; background: #221F26"><img src="{{ r.img }}" alt="{{ r.alt }}" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center top; display: block"></span>
+                <span style="padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 4px; text-align: right">
+                  <span style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 21px">{{ r.name }}</span>
+                  <span dir="ltr" style="font-size: 13px; color: #D8B48A; text-align: right">{{ r.code }}</span>
+                </span>
+              </a>
+            </sc-for>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+            <a href="tel:+972532737885" class="jw-btn" style="background: linear-gradient(135deg, #F1DDC3, #C99E6E); color: #0E0D10; text-decoration: none; font-weight: 700; padding: 16px 32px; border-radius: 999px; font-size: 17px">{{ t.qWant }}</a>
+            <button type="button" onClick="{{ restart }}" class="jw-btn" style="font-family: Heebo, Arial, sans-serif; background: transparent; color: #F4EFE9; border: 1px solid rgba(216,180,138,.55); cursor: pointer; padding: 16px 30px; border-radius: 999px; font-size: 17px">{{ t.qAgain }}</button>
+          </div>
+        </div>
+      </sc-if>
+    </div>
+  </section>
+
+  <section aria-label="{{ t.aGallery }}" style="padding: 10px 0 20px; overflow: hidden">
+    <div dir="ltr" style="display: flex; flex-direction: column; gap: 18px">
+      <div class="jw-marquee jw-slow" style="display: flex; gap: 18px; width: max-content">
+        <sc-for list="{{ galleryA }}" as="g" hint-placeholder-count="10">
+          <img src="{{ g.img }}" alt="" style="width: 150px; height: 200px; object-fit: cover; border-radius: 22px; display: block; background: #221F26; border: 1px solid #2B2830">
+        </sc-for>
+      </div>
+      <div class="jw-marquee-r" style="display: flex; gap: 18px; width: max-content">
+        <sc-for list="{{ galleryB }}" as="g" hint-placeholder-count="10">
+          <img src="{{ g.img }}" alt="" style="width: 150px; height: 200px; object-fit: cover; border-radius: 22px; display: block; background: #221F26; border: 1px solid #2B2830">
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" style="padding: 104px 0 104px">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+      <div class="jw-reveal" style="display: flex; flex-direction: column; gap: 10px">
+        <p style="margin: 0; color: #D8B48A; font-size: 15px; letter-spacing: 4px">{{ t.vEyebrow }}</p>
+        <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(38px, 4.4vw, 58px); line-height: 1.1">{{ t.vH1 }} <span class="jw-gold" style="font-weight: 700">{{ t.vH2 }}</span></h2>
+      </div>
+      <p style="margin: 0; font-size: 17px; color: #B8B0A8">{{ t.vScroll }}</p>
+    </div>
+    <div class="jw-reels" style="margin-top: 40px; display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 14px max(24px, calc((100% - 1192px) / 2)) 26px">
+      <sc-for list="{{ reels }}" as="v" hint-placeholder-count="7">
+        <figure class="jw-reel" style="margin: 0; flex: 0 0 auto; width: 260px; scroll-snap-align: start; position: relative; border-radius: 26px; overflow: hidden; background: #17151A">
+          <video src="{{ v.src }}" autoplay muted loop playsinline preload="auto" aria-label="{{ v.label }}" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block"></video>
+          <figcaption style="position: absolute; inset: auto 0 0 0; padding: 40px 18px 18px; background: linear-gradient(to top, rgba(14,13,16,.92), rgba(14,13,16,0)); font-size: 16px; font-weight: 500">{{ v.label }}</figcaption>
+        </figure>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="padding: 104px 24px; background: #131116">
+    <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+      <div class="jw-reveal" style="display: flex; flex-direction: column; gap: 10px; align-items: center; text-align: center">
+        <p style="margin: 0; color: #D8B48A; font-size: 15px; letter-spacing: 4px">{{ t.whyEyebrow }}</p>
+        <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.1">{{ t.whyH1 }} <span class="jw-gold" style="font-weight: 700">{{ t.whyH2 }}</span></h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+        <div class="jw-card jw-reveal" style="padding: 32px 28px; border: 1px solid #2B2830; border-radius: 24px; background: #17151A; display: flex; flex-direction: column; gap: 14px">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D8B48A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 0 0 18M3.6 9h16.8M3.6 15h16.8"></path></svg>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 500">{{ t.w1h }}</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #C9C1B9">{{ t.w1p }}</p>
+        </div>
+        <div class="jw-card jw-reveal" style="padding: 32px 28px; border: 1px solid #2B2830; border-radius: 24px; background: #17151A; display: flex; flex-direction: column; gap: 14px">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D8B48A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 500">{{ t.w2h }}</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #C9C1B9">{{ t.w2p }}</p>
+        </div>
+        <div class="jw-card jw-reveal" style="padding: 32px 28px; border: 1px solid #2B2830; border-radius: 24px; background: #17151A; display: flex; flex-direction: column; gap: 14px">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D8B48A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 500" id="returns">{{ t.w3h }}</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #C9C1B9">{{ t.w3p }}</p>
+        </div>
+        <div class="jw-card jw-reveal" style="padding: 32px 28px; border: 1px solid #2B2830; border-radius: 24px; background: #17151A; display: flex; flex-direction: column; gap: 14px">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D8B48A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"></path><circle cx="7" cy="7" r="1.5"></circle></svg>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 500">{{ t.w4h }}</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.7; color: #C9C1B9">{{ t.w4p }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" style="padding: 104px 24px">
+    <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+      <div class="jw-reveal" style="display: flex; flex-direction: column; gap: 10px">
+        <p style="margin: 0; color: #D8B48A; font-size: 15px; letter-spacing: 4px">{{ t.navHow }}</p>
+        <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.1">{{ t.howH1 }} <span class="jw-gold" style="font-weight: 700">{{ t.howH2 }}</span></h2>
+      </div>
+      <div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px">
+        <div class="jw-reveal" style="display: flex; flex-direction: column; gap: 16px">
+          <span style="width: 76px; height: 76px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid #D8B48A; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 36px; color: #F1DDC3; background: #17151A">1</span>
+          <h3 style="margin: 0; font-size: 23px; font-weight: 500">{{ t.s1h }}</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #C9C1B9">{{ t.s1p }}</p>
+        </div>
+        <div class="jw-reveal" style="display: flex; flex-direction: column; gap: 16px">
+          <span style="width: 76px; height: 76px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid #D8B48A; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 36px; color: #F1DDC3; background: #17151A">2</span>
+          <h3 style="margin: 0; font-size: 23px; font-weight: 500">{{ t.s2h }}</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #C9C1B9">{{ t.s2p }}</p>
+        </div>
+        <div class="jw-reveal" style="display: flex; flex-direction: column; gap: 16px">
+          <span style="width: 76px; height: 76px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid #D8B48A; font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 36px; color: #0E0D10; background: linear-gradient(135deg, #F1DDC3, #C99E6E)">3</span>
+          <h3 style="margin: 0; font-size: 23px; font-weight: 500">{{ t.s3h }}</h3>
+          <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #C9C1B9">{{ t.s3p }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 0 24px 104px">
+    <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <h2 class="jw-reveal" style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(34px, 4vw, 50px)">{{ t.testiH }}</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px">
+        <figure class="jw-card jw-reveal" style="margin: 0; padding: 34px; background: #17151A; border: 1px solid #2B2830; border-radius: 24px; display: flex; flex-direction: column; gap: 18px">
+          <span aria-hidden="true" class="jw-gold" style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 64px; line-height: .6">”</span>
+          <blockquote style="margin: 0; font-size: 19px; line-height: 1.7">{{ t.testiQ }}</blockquote>
+          <figcaption style="color: #D8B48A; font-size: 15px">{{ t.testiN }}</figcaption>
+        </figure>
+        <figure class="jw-card jw-reveal" style="margin: 0; padding: 34px; background: #17151A; border: 1px solid #2B2830; border-radius: 24px; display: flex; flex-direction: column; gap: 18px">
+          <span aria-hidden="true" class="jw-gold" style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 64px; line-height: .6">”</span>
+          <blockquote style="margin: 0; font-size: 19px; line-height: 1.7">{{ t.testiQ }}</blockquote>
+          <figcaption style="color: #D8B48A; font-size: 15px">{{ t.testiN }}</figcaption>
+        </figure>
+        <figure class="jw-card jw-reveal" style="margin: 0; padding: 34px; background: #17151A; border: 1px solid #2B2830; border-radius: 24px; display: flex; flex-direction: column; gap: 18px">
+          <span aria-hidden="true" class="jw-gold" style="font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 64px; line-height: .6">”</span>
+          <blockquote style="margin: 0; font-size: 19px; line-height: 1.7">{{ t.testiQ }}</blockquote>
+          <figcaption style="color: #D8B48A; font-size: 15px">{{ t.testiN }}</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="lead" style="padding: 0 24px 90px">
+    <div class="jw-reveal" style="max-width: 880px; margin: 0 auto; background: #17151A; border: 1px solid #2B2830; border-radius: 32px; padding: clamp(32px, 5vw, 56px); display: flex; flex-direction: column; gap: 26px">
+      <div style="display: flex; flex-direction: column; gap: 10px; text-align: center; align-items: center">
+        <p style="margin: 0; color: #D8B48A; font-size: 15px; letter-spacing: 4px">{{ t.leadEyebrow }}</p>
+        <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(32px, 3.8vw, 46px); line-height: 1.15">{{ t.leadH1 }} <span class="jw-gold" style="font-weight: 700">{{ t.leadH2 }}</span></h2>
+        <p style="margin: 0; font-size: 17px; color: #C9C1B9">{{ t.leadP }}</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500; color: #D9D2CA">{{ t.fNameL }}
+          <input type="text" class="jw-field" value="{{ fName }}" onChange="{{ setName }}" placeholder="{{ t.phName }}" style="font-family: Heebo, Arial, sans-serif; font-size: 17px; padding: 14px 18px; box-sizing: border-box; border-radius: 16px; border: 1px solid #3A3540; background: #0E0D10; color: #F4EFE9; min-height: 52px">
+        </label>
+        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500; color: #D9D2CA">{{ t.fShadeL }}
+          <select class="jw-field" value="{{ fShade }}" onChange="{{ setShade }}" style="font-family: Heebo, Arial, sans-serif; font-size: 17px; padding: 14px 18px; box-sizing: border-box; border-radius: 16px; border: 1px solid #3A3540; background: #0E0D10; color: #F4EFE9; min-height: 52px">
+            <option value="">{{ t.optNone }}</option>
+            <option value="dark">{{ t.optDark }}</option>
+            <option value="mid">{{ t.optMid }}</option>
+            <option value="light">{{ t.optLight }}</option>
+          </select>
+        </label>
+      </div>
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 500; color: #D9D2CA">{{ t.fMsgL }}
+        <textarea class="jw-field" rows="3" value="{{ fMsg }}" onChange="{{ setMsg }}" placeholder="{{ t.phMsg }}" style="font-family: Heebo, Arial, sans-serif; font-size: 17px; padding: 14px 18px; box-sizing: border-box; border-radius: 16px; border: 1px solid #3A3540; background: #0E0D10; color: #F4EFE9; resize: vertical"></textarea>
+      </label>
+      <a href="{{ waLink }}" class="jw-btn" style="align-self: center; display: flex; align-items: center; gap: 12px; background: #25D366; color: #0B3B1E; text-decoration: none; font-weight: 700; padding: 18px 40px; border-radius: 999px; font-size: 19px">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B3B1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.6z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 .8a4 4 0 0 1-2.3-2.3l.8-1-1-2z"></path></svg>
+        {{ t.fSend }}
+      </a>
+    </div>
+  </section>
+
+  <section id="contact" style="padding: 0 24px 110px">
+    <div class="jw-reveal" style="max-width: 1240px; margin: 0 auto; padding: 2px; border-radius: 34px; background: linear-gradient(120deg, #B98E5E, #F6E3C8, #8A6A47, #F6E3C8, #B98E5E); background-size: 300% 100%; animation: jw-shimmer 9s linear infinite">
+      <div style="position: relative; overflow: hidden; border-radius: 32px; background: #141217; padding: clamp(40px, 6vw, 80px) clamp(24px, 5vw, 64px); display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
+        <div aria-hidden="true" class="jw-glow" style="position: absolute; top: -180px; right: -120px; width: 480px; height: 480px; border-radius: 50%; background: radial-gradient(circle, rgba(216,180,138,.2), rgba(216,180,138,0) 65%); pointer-events: none"></div>
+        <div style="position: relative; flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px">
+          <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 300; font-size: clamp(38px, 4.6vw, 62px); line-height: 1.08">{{ t.ctaH1 }}<br><span class="jw-gold" style="font-weight: 700">{{ t.ctaH2 }}</span></h2>
+          <p style="margin: 0; font-size: 19px; line-height: 1.7; color: #C9C1B9">{{ t.ctaP }}</p>
+          <p style="margin: 0; font-size: 16px; color: #B8B0A8">{{ t.ctaHours }}</p>
+        </div>
+        <div style="position: relative; flex: 0 1 340px; display: flex; flex-direction: column; gap: 12px">
+          <a href="tel:+972532737885" class="jw-btn jw-pulse" style="background: linear-gradient(135deg, #F1DDC3, #C99E6E); color: #0E0D10; text-decoration: none; text-align: center; font-weight: 700; padding: 20px 28px; border-radius: 999px; font-size: 24px; letter-spacing: 1px"><span dir="ltr">053-273-7885</span></a>
+          <a href="https://wa.me/972532737885" class="jw-btn" style="border: 1px solid rgba(216,180,138,.6); color: #F4EFE9; text-decoration: none; text-align: center; font-weight: 500; padding: 18px 28px; border-radius: 999px; font-size: 18px">{{ t.ctaWa }}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="border-top: 1px solid #2B2830; background: #131116; padding: 56px 24px 110px">
+    <div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 36px; color: #B8B0A8; font-size: 16px">
+      <div><img src="assets/logo.webp" alt="Jo-wigs" style="width: 150px; max-width: 100%; height: auto; display: block"></div>
+      <nav aria-label="{{ t.aMap }}" style="display: flex; flex-direction: column; gap: 4px">
+        <h3 style="margin: 0 0 6px; font-size: 17px; color: #F4EFE9">{{ t.fMap }}</h3>
+        <a href="#collection" style="color: #B8B0A8; text-decoration: none; padding: 6px 0">{{ t.navCol }}</a>
+        <a href="#finder" style="color: #B8B0A8; text-decoration: none; padding: 6px 0">{{ t.navFind }}</a>
+        <a href="#videos" style="color: #B8B0A8; text-decoration: none; padding: 6px 0">{{ t.navVid }}</a>
+        <a href="#how" style="color: #B8B0A8; text-decoration: none; padding: 6px 0">{{ t.navHow }}</a>
+      </nav>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <h3 style="margin: 0 0 6px; font-size: 17px; color: #F4EFE9">{{ t.fContact }}</h3>
+        <a href="tel:+972532737885" style="color: #B8B0A8; text-decoration: none; padding: 6px 0">{{ t.fPhone }} <span dir="ltr">053-273-7885</span></a>
+        <a href="https://wa.me/972532737885" style="color: #B8B0A8; text-decoration: none; padding: 6px 0">{{ t.fWa }}</a>
+        <span style="padding: 6px 0">{{ t.fHours }}</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <h3 style="margin: 0 0 6px; font-size: 17px; color: #F4EFE9">{{ t.fInfo }}</h3>
+        <button type="button" onClick="{{ openStmt }}" style="font-family: inherit; font-size: 16px; text-align: start; background: none; border: 0; cursor: pointer; color: #B8B0A8; padding: 6px 0">{{ t.stmt }}</button>
+        <a href="#top" style="color: #B8B0A8; text-decoration: none; padding: 6px 0">{{ t.fPrivacy }}</a>
+        <a href="#returns" style="color: #B8B0A8; text-decoration: none; padding: 6px 0">{{ t.fReturns }}</a>
+      </div>
+    </div>
+    <p style="max-width: 1240px; margin: 36px auto 0; padding-top: 22px; border-top: 1px solid #2B2830; color: #9A939E; font-size: 14px">{{ t.fRights }}</p>
+  </footer>
+
+  <a href="https://wa.me/972532737885" aria-label="{{ t.aWa }}" class="jw-btn" style="position: fixed; bottom: 94px; left: 22px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: #25D366; box-shadow: 0 12px 28px -10px rgba(0,0,0,.6)">
+    <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.6z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 .8a4 4 0 0 1-2.3-2.3l.8-1-1-2z"></path></svg>
+  </a>
+  <a href="tel:+972532737885" aria-label="{{ t.aCall }}" class="jw-pulse" style="position: fixed; bottom: 22px; left: 22px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #F1DDC3, #C99E6E)">
+    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E0D10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>
+  </a>
+
+  <button type="button" onClick="{{ toggleA11y }}" aria-label="{{ t.a11yOpen }}" aria-expanded="{{ a11yExpanded }}" class="jw-btn" style="position: fixed; bottom: 22px; right: 22px; z-index: 40; width: 60px; height: 60px; border-radius: 50%; border: 2px solid #F1DDC3; background: #1F4E8C; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 28px -10px rgba(0,0,0,.7)">
+    <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.2" r="1.8"></circle><path d="M5 8l7 1.5L19 8"></path><path d="M12 9.5v5"></path><path d="M12 14.5l-3.5 6"></path><path d="M12 14.5l3.5 6"></path></svg>
+  </button>
+  <sc-if value="{{ a11yOpen }}" hint-placeholder-val="{{ false }}">
+    <div role="dialog" aria-label="{{ t.a11yTitle }}" style="position: fixed; bottom: 94px; right: 22px; z-index: 41; width: min(320px, calc(100vw - 44px)); max-height: calc(100vh - 130px); overflow-y: auto; background: #17151A; border: 1px solid #D8B48A; border-radius: 22px; padding: 20px; box-shadow: 0 30px 70px -20px rgba(0,0,0,.9); display: flex; flex-direction: column; gap: 12px; font-family: Arial, Heebo, sans-serif">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px">
+        <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #F4EFE9">{{ t.a11yTitle }}</h2>
+        <button type="button" onClick="{{ toggleA11y }}" aria-label="{{ t.close }}" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #3A3540; background: transparent; color: #F4EFE9; cursor: pointer; font-size: 22px; line-height: 1">×</button>
+      </div>
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border: 1px solid #2B2830; border-radius: 14px">
+        <span style="font-size: 16px; color: #F4EFE9">{{ t.textSize }}</span>
+        <div style="display: flex; gap: 8px; align-items: center">
+          <button type="button" onClick="{{ zoomOut }}" aria-label="{{ t.smaller }}" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid #3A3540; background: #0E0D10; color: #F4EFE9; cursor: pointer; font-size: 16px; font-weight: 700">A-</button>
+          <span style="min-width: 44px; text-align: center; color: #F1DDC3; font-size: 15px">{{ zoomPct }}</span>
+          <button type="button" onClick="{{ zoomIn }}" aria-label="{{ t.larger }}" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid #3A3540; background: #0E0D10; color: #F4EFE9; cursor: pointer; font-size: 19px; font-weight: 700">A+</button>
+        </div>
+      </div>
+      <sc-for list="{{ a11yOpts }}" as="o" hint-placeholder-count="5">
+        <button type="button" onClick="{{ o.pick }}" aria-pressed="{{ o.pressed }}" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; padding: 10px 14px; border-radius: 14px; border: 1px solid {{ o.border }}; background: {{ o.bg }}; color: #F4EFE9; cursor: pointer; font-family: inherit; font-size: 16px; text-align: start">
+          <span>{{ o.label }}</span>
+          <span aria-hidden="true" style="width: 40px; height: 22px; border-radius: 999px; background: {{ o.track }}; position: relative; flex: 0 0 auto"><span style="position: absolute; top: 3px; {{ o.knobSide }}: 3px; width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF"></span></span>
+        </button>
+      </sc-for>
+      <div style="display: flex; gap: 10px">
+        <button type="button" onClick="{{ resetA11y }}" style="flex: 1; min-height: 46px; border-radius: 14px; border: 1px solid #3A3540; background: transparent; color: #F4EFE9; cursor: pointer; font-family: inherit; font-size: 15px">{{ t.reset }}</button>
+        <button type="button" onClick="{{ openStmt }}" style="flex: 1.4; min-height: 46px; border-radius: 14px; border: 0; background: #F1DDC3; color: #0E0D10; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 700">{{ t.stmt }}</button>
+      </div>
+    </div>
+  </sc-if>
+  <sc-if value="{{ stmtOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.75); display: flex; align-items: center; justify-content: center; padding: 20px">
+      <div role="dialog" aria-modal="true" aria-label="{{ t.stmt }}" style="width: min(720px, 100%); max-height: 86vh; overflow-y: auto; background: #17151A; border: 1px solid #D8B48A; border-radius: 26px; padding: clamp(24px, 4vw, 44px); display: flex; flex-direction: column; gap: 16px; font-family: Heebo, Arial, sans-serif; color: #F4EFE9">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+          <h2 style="margin: 0; font-family: 'Frank Ruhl Libre', Georgia, serif; font-weight: 500; font-size: 34px">{{ t.stmt }}</h2>
+          <button type="button" onClick="{{ closeStmt }}" aria-label="{{ t.close }}" style="width: 46px; height: 46px; flex: 0 0 auto; border-radius: 50%; border: 1px solid #3A3540; background: transparent; color: #F4EFE9; cursor: pointer; font-size: 24px; line-height: 1">×</button>
+        </div>
+        <sc-for list="{{ stmtBlocks }}" as="b" hint-placeholder-count="5">
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <sc-if value="{{ b.hasH }}" hint-placeholder-val="{{ true }}"><h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 700; color: #F1DDC3">{{ b.h }}</h3></sc-if>
+            <p style="margin: 0; font-size: 17px; line-height: 1.8; color: #D9D2CA">{{ b.p }}</p>
+          </div>
+        </sc-for>
+        <button type="button" onClick="{{ closeStmt }}" class="jw-btn" style="align-self: flex-start; min-height: 48px; padding: 12px 30px; border-radius: 999px; border: 0; background: linear-gradient(135deg, #F1DDC3, #C99E6E); color: #0E0D10; font-weight: 700; font-size: 16px; cursor: pointer; font-family: inherit">{{ t.close }}</button>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</template>
+<script>
+(function(global,factory){typeof exports==="object"&&typeof module!=="undefined"?module.exports=factory():typeof define==="function"&&define.amd?define(factory):(global=global||self,global.morphdom=factory())})(this,function(){"use strict";var DOCUMENT_FRAGMENT_NODE=11;function morphAttrs(fromNode,toNode){var toNodeAttrs=toNode.attributes;var attr;var attrName;var attrNamespaceURI;var attrValue;var fromValue;if(toNode.nodeType===DOCUMENT_FRAGMENT_NODE||fromNode.nodeType===DOCUMENT_FRAGMENT_NODE){return}for(var i=toNodeAttrs.length-1;i>=0;i--){attr=toNodeAttrs[i];attrName=attr.name;attrNamespaceURI=attr.namespaceURI;attrValue=attr.value;if(attrNamespaceURI){attrName=attr.localName||attrName;fromValue=fromNode.getAttributeNS(attrNamespaceURI,attrName);if(fromValue!==attrValue){if(attr.prefix==="xmlns"){attrName=attr.name}fromNode.setAttributeNS(attrNamespaceURI,attrName,attrValue)}}else{fromValue=fromNode.getAttribute(attrName);if(fromValue!==attrValue){fromNode.setAttribute(attrName,attrValue)}}}var fromNodeAttrs=fromNode.attributes;for(var d=fromNodeAttrs.length-1;d>=0;d--){attr=fromNodeAttrs[d];attrName=attr.name;attrNamespaceURI=attr.namespaceURI;if(attrNamespaceURI){attrName=attr.localName||attrName;if(!toNode.hasAttributeNS(attrNamespaceURI,attrName)){fromNode.removeAttributeNS(attrNamespaceURI,attrName)}}else{if(!toNode.hasAttribute(attrName)){fromNode.removeAttribute(attrName)}}}}var range;var NS_XHTML="http://www.w3.org/1999/xhtml";var doc=typeof document==="undefined"?undefined:document;var HAS_TEMPLATE_SUPPORT=!!doc&&"content"in doc.createElement("template");var HAS_RANGE_SUPPORT=!!doc&&doc.createRange&&"createContextualFragment"in doc.createRange();function createFragmentFromTemplate(str){var template=doc.createElement("template");template.innerHTML=str;return template.content.childNodes[0]}function createFragmentFromRange(str){if(!range){range=doc.createRange();range.selectNode(doc.body)}var fragment=range.createContextualFragment(str);return fragment.childNodes[0]}function createFragmentFromWrap(str){var fragment=doc.createElement("body");fragment.innerHTML=str;return fragment.childNodes[0]}function toElement(str){str=str.trim();if(HAS_TEMPLATE_SUPPORT){return createFragmentFromTemplate(str)}else if(HAS_RANGE_SUPPORT){return createFragmentFromRange(str)}return createFragmentFromWrap(str)}function compareNodeNames(fromEl,toEl){var fromNodeName=fromEl.nodeName;var toNodeName=toEl.nodeName;var fromCodeStart,toCodeStart;if(fromNodeName===toNodeName){return true}fromCodeStart=fromNodeName.charCodeAt(0);toCodeStart=toNodeName.charCodeAt(0);if(fromCodeStart<=90&&toCodeStart>=97){return fromNodeName===toNodeName.toUpperCase()}else if(toCodeStart<=90&&fromCodeStart>=97){return toNodeName===fromNodeName.toUpperCase()}else{return false}}function createElementNS(name,namespaceURI){return!namespaceURI||namespaceURI===NS_XHTML?doc.createElement(name):doc.createElementNS(namespaceURI,name)}function moveChildren(fromEl,toEl){var curChild=fromEl.firstChild;while(curChild){var nextChild=curChild.nextSibling;toEl.appendChild(curChild);curChild=nextChild}return toEl}function syncBooleanAttrProp(fromEl,toEl,name){if(fromEl[name]!==toEl[name]){fromEl[name]=toEl[name];if(fromEl[name]){fromEl.setAttribute(name,"")}else{fromEl.removeAttribute(name)}}}var specialElHandlers={OPTION:function(fromEl,toEl){var parentNode=fromEl.parentNode;if(parentNode){var parentName=parentNode.nodeName.toUpperCase();if(parentName==="OPTGROUP"){parentNode=parentNode.parentNode;parentName=parentNode&&parentNode.nodeName.toUpperCase()}if(parentName==="SELECT"&&!parentNode.hasAttribute("multiple")){if(fromEl.hasAttribute("selected")&&!toEl.selected){fromEl.setAttribute("selected","selected");fromEl.removeAttribute("selected")}parentNode.selectedIndex=-1}}syncBooleanAttrProp(fromEl,toEl,"selected")},INPUT:function(fromEl,toEl){syncBooleanAttrProp(fromEl,toEl,"checked");syncBooleanAttrProp(fromEl,toEl,"disabled");if(fromEl.value!==toEl.value){fromEl.value=toEl.value}if(!toEl.hasAttribute("value")){fromEl.removeAttribute("value")}},TEXTAREA:function(fromEl,toEl){var newValue=toEl.value;if(fromEl.value!==newValue){fromEl.value=newValue}var firstChild=fromEl.firstChild;if(firstChild){var oldValue=firstChild.nodeValue;if(oldValue==newValue||!newValue&&oldValue==fromEl.placeholder){return}firstChild.nodeValue=newValue}},SELECT:function(fromEl,toEl){if(!toEl.hasAttribute("multiple")){var selectedIndex=-1;var i=0;var curChild=fromEl.firstChild;var optgroup;var nodeName;while(curChild){nodeName=curChild.nodeName&&curChild.nodeName.toUpperCase();if(nodeName==="OPTGROUP"){optgroup=curChild;curChild=optgroup.firstChild}else{if(nodeName==="OPTION"){if(curChild.hasAttribute("selected")){selectedIndex=i;break}i++}curChild=curChild.nextSibling;if(!curChild&&optgroup){curChild=optgroup.nextSibling;optgroup=null}}}fromEl.selectedIndex=selectedIndex}}};var ELEMENT_NODE=1;var DOCUMENT_FRAGMENT_NODE$1=11;var TEXT_NODE=3;var COMMENT_NODE=8;function noop(){}function defaultGetNodeKey(node){if(node){return node.getAttribute&&node.getAttribute("id")||node.id}}function morphdomFactory(morphAttrs){return function morphdom(fromNode,toNode,options){if(!options){options={}}if(typeof toNode==="string"){if(fromNode.nodeName==="#document"||fromNode.nodeName==="HTML"||fromNode.nodeName==="BODY"){var toNodeHtml=toNode;toNode=doc.createElement("html");toNode.innerHTML=toNodeHtml}else{toNode=toElement(toNode)}}else if(toNode.nodeType===DOCUMENT_FRAGMENT_NODE$1){toNode=toNode.firstElementChild}var getNodeKey=options.getNodeKey||defaultGetNodeKey;var onBeforeNodeAdded=options.onBeforeNodeAdded||noop;var onNodeAdded=options.onNodeAdded||noop;var onBeforeElUpdated=options.onBeforeElUpdated||noop;var onElUpdated=options.onElUpdated||noop;var onBeforeNodeDiscarded=options.onBeforeNodeDiscarded||noop;var onNodeDiscarded=options.onNodeDiscarded||noop;var onBeforeElChildrenUpdated=options.onBeforeElChildrenUpdated||noop;var skipFromChildren=options.skipFromChildren||noop;var addChild=options.addChild||function(parent,child){return parent.appendChild(child)};var childrenOnly=options.childrenOnly===true;var fromNodesLookup=Object.create(null);var keyedRemovalList=[];function addKeyedRemoval(key){keyedRemovalList.push(key)}function walkDiscardedChildNodes(node,skipKeyedNodes){if(node.nodeType===ELEMENT_NODE){var curChild=node.firstChild;while(curChild){var key=undefined;if(skipKeyedNodes&&(key=getNodeKey(curChild))){addKeyedRemoval(key)}else{onNodeDiscarded(curChild);if(curChild.firstChild){walkDiscardedChildNodes(curChild,skipKeyedNodes)}}curChild=curChild.nextSibling}}}function removeNode(node,parentNode,skipKeyedNodes){if(onBeforeNodeDiscarded(node)===false){return}if(parentNode){parentNode.removeChild(node)}onNodeDiscarded(node);walkDiscardedChildNodes(node,skipKeyedNodes)}function indexTree(node){if(node.nodeType===ELEMENT_NODE||node.nodeType===DOCUMENT_FRAGMENT_NODE$1){var curChild=node.firstChild;while(curChild){var key=getNodeKey(curChild);if(key){fromNodesLookup[key]=curChild}indexTree(curChild);curChild=curChild.nextSibling}}}indexTree(fromNode);function handleNodeAdded(el){onNodeAdded(el);var curChild=el.firstChild;while(curChild){var nextSibling=curChild.nextSibling;var key=getNodeKey(curChild);if(key){var unmatchedFromEl=fromNodesLookup[key];if(unmatchedFromEl&&compareNodeNames(curChild,unmatchedFromEl)){curChild.parentNode.replaceChild(unmatchedFromEl,curChild);morphEl(unmatchedFromEl,curChild)}else{handleNodeAdded(curChild)}}else{handleNodeAdded(curChild)}curChild=nextSibling}}function cleanupFromEl(fromEl,curFromNodeChild,curFromNodeKey){while(curFromNodeChild){var fromNextSibling=curFromNodeChild.nextSibling;if(curFromNodeKey=getNodeKey(curFromNodeChild)){addKeyedRemoval(curFromNodeKey)}else{removeNode(curFromNodeChild,fromEl,true)}curFromNodeChild=fromNextSibling}}function morphEl(fromEl,toEl,childrenOnly){var toElKey=getNodeKey(toEl);if(toElKey){delete fromNodesLookup[toElKey]}if(!childrenOnly){var beforeUpdateResult=onBeforeElUpdated(fromEl,toEl);if(beforeUpdateResult===false){return}else if(beforeUpdateResult instanceof HTMLElement){fromEl=beforeUpdateResult;indexTree(fromEl)}morphAttrs(fromEl,toEl);onElUpdated(fromEl);if(onBeforeElChildrenUpdated(fromEl,toEl)===false){return}}if(fromEl.nodeName!=="TEXTAREA"){morphChildren(fromEl,toEl)}else{specialElHandlers.TEXTAREA(fromEl,toEl)}}function morphChildren(fromEl,toEl){var skipFrom=skipFromChildren(fromEl,toEl);var curToNodeChild=toEl.firstChild;var curFromNodeChild=fromEl.firstChild;var curToNodeKey;var curFromNodeKey;var fromNextSibling;var toNextSibling;var matchingFromEl;outer:while(curToNodeChild){toNextSibling=curToNodeChild.nextSibling;curToNodeKey=getNodeKey(curToNodeChild);while(!skipFrom&&curFromNodeChild){fromNextSibling=curFromNodeChild.nextSibling;if(curToNodeChild.isSameNode&&curToNodeChild.isSameNode(curFromNodeChild)){curToNodeChild=toNextSibling;curFromNodeChild=fromNextSibling;continue outer}curFromNodeKey=getNodeKey(curFromNodeChild);var curFromNodeType=curFromNodeChild.nodeType;var isCompatible=undefined;if(curFromNodeType===curToNodeChild.nodeType){if(curFromNodeType===ELEMENT_NODE){if(curToNodeKey){if(curToNodeKey!==curFromNodeKey){if(matchingFromEl=fromNodesLookup[curToNodeKey]){if(fromNextSibling===matchingFromEl){isCompatible=false}else{fromEl.insertBefore(matchingFromEl,curFromNodeChild);if(curFromNodeKey){addKeyedRemoval(curFromNodeKey)}else{removeNode(curFromNodeChild,fromEl,true)}curFromNodeChild=matchingFromEl;curFromNodeKey=getNodeKey(curFromNodeChild)}}else{isCompatible=false}}}else if(curFromNodeKey){isCompatible=false}isCompatible=isCompatible!==false&&compareNodeNames(curFromNodeChild,curToNodeChild);if(isCompatible){morphEl(curFromNodeChild,curToNodeChild)}}else if(curFromNodeType===TEXT_NODE||curFromNodeType==COMMENT_NODE){isCompatible=true;if(curFromNodeChild.nodeValue!==curToNodeChild.nodeValue){curFromNodeChild.nodeValue=curToNodeChild.nodeValue}}}if(isCompatible){curToNodeChild=toNextSibling;curFromNodeChild=fromNextSibling;continue outer}if(curFromNodeKey){addKeyedRemoval(curFromNodeKey)}else{removeNode(curFromNodeChild,fromEl,true)}curFromNodeChild=fromNextSibling}if(curToNodeKey&&(matchingFromEl=fromNodesLookup[curToNodeKey])&&compareNodeNames(matchingFromEl,curToNodeChild)){if(!skipFrom){addChild(fromEl,matchingFromEl)}morphEl(matchingFromEl,curToNodeChild)}else{var onBeforeNodeAddedResult=onBeforeNodeAdded(curToNodeChild);if(onBeforeNodeAddedResult!==false){if(onBeforeNodeAddedResult){curToNodeChild=onBeforeNodeAddedResult}if(curToNodeChild.actualize){curToNodeChild=curToNodeChild.actualize(fromEl.ownerDocument||doc)}addChild(fromEl,curToNodeChild);handleNodeAdded(curToNodeChild)}}curToNodeChild=toNextSibling;curFromNodeChild=fromNextSibling}cleanupFromEl(fromEl,curFromNodeChild,curFromNodeKey);var specialElHandler=specialElHandlers[fromEl.nodeName];if(specialElHandler){specialElHandler(fromEl,toEl)}}var morphedNode=fromNode;var morphedNodeType=morphedNode.nodeType;var toNodeType=toNode.nodeType;if(!childrenOnly){if(morphedNodeType===ELEMENT_NODE){if(toNodeType===ELEMENT_NODE){if(!compareNodeNames(fromNode,toNode)){onNodeDiscarded(fromNode);morphedNode=moveChildren(fromNode,createElementNS(toNode.nodeName,toNode.namespaceURI))}}else{morphedNode=toNode}}else if(morphedNodeType===TEXT_NODE||morphedNodeType===COMMENT_NODE){if(toNodeType===morphedNodeType){if(morphedNode.nodeValue!==toNode.nodeValue){morphedNode.nodeValue=toNode.nodeValue}return morphedNode}else{morphedNode=toNode}}}if(morphedNode===toNode){onNodeDiscarded(fromNode)}else{if(toNode.isSameNode&&toNode.isSameNode(morphedNode)){return}morphEl(morphedNode,toNode,childrenOnly);if(keyedRemovalList){for(var i=0,len=keyedRemovalList.length;i<len;i++){var elToRemove=fromNodesLookup[keyedRemovalList[i]];if(elToRemove){removeNode(elToRemove,elToRemove.parentNode,false)}}}}if(!childrenOnly&&morphedNode!==fromNode&&fromNode.parentNode){if(morphedNode.actualize){morphedNode=morphedNode.actualize(fromNode.ownerDocument||doc)}fromNode.parentNode.replaceChild(morphedNode,fromNode)}return morphedNode}}var morphdom=morphdomFactory(morphAttrs);return morphdom});
+</script>
+<script>
+
+(function(){
+  var root=document.getElementById('app');
+  var tpl=document.getElementById('tpl').content;
+  var handlers={}, refs={}, hid=0, comp=null, scheduled=false;
+  var EV={onclick:'click',oninput:'input',onchange:'change'};
+  function look(path, scope){
+    path=path.trim();
+    if(path==='true')return true; if(path==='false')return false;
+    if(/^-?\d+(\.\d+)?$/.test(path))return Number(path);
+    var parts=path.split('.'), v;
+    for(var i=scope.length-1;i>=0;i--){ if(scope[i] && parts[0] in scope[i]){ v=scope[i][parts[0]]; break; } }
+    for(var j=1;j<parts.length && v!=null;j++) v=v[parts[j]];
+    return v;
+  }
+  var HOLE=/\{\{\s*([^}]+?)\s*\}\}/g, WHOLE=/^\s*\{\{\s*([^}]+?)\s*\}\}\s*$/;
+  function interp(s,scope){ return s.replace(HOLE,function(_,p){ var v=look(p,scope); return v==null?'':String(v); }); }
+  function build(node, scope, parent){
+    if(node.nodeType===3){ parent.appendChild(document.createTextNode(interp(node.nodeValue,scope))); return; }
+    if(node.nodeType!==1) return;
+    var tag=node.localName;
+    if(tag==='sc-for'){
+      var list=look(WHOLE.exec(node.getAttribute('list'))[1],scope)||[], as=node.getAttribute('as');
+      list.forEach(function(it,i){ var s={}; s[as]=it; s.$index=i; var sc=scope.concat([s]); node.childNodes.forEach(function(c){ build(c,sc,parent); }); });
+      return;
+    }
+    if(tag==='sc-if'){
+      if(look(WHOLE.exec(node.getAttribute('value'))[1],scope)) node.childNodes.forEach(function(c){ build(c,scope,parent); });
+      return;
+    }
+    var el=node.namespaceURI==='http://www.w3.org/2000/svg'?document.createElementNS(node.namespaceURI,node.tagName):document.createElement(tag);
+    var val=null;
+    for(var a=0;a<node.attributes.length;a++){
+      var at=node.attributes[a], n=at.name, v=at.value;
+      if(n.indexOf('hint-')===0) continue;
+      if(EV[n]){ var m=WHOLE.exec(v); if(m){ var fn=look(m[1],scope); if(typeof fn==='function'){ var id='h'+(hid++); handlers[id]=fn; el.setAttribute('data-on-'+EV[n],id); } } continue; }
+      if(n==='ref'){ var m2=WHOLE.exec(v); if(m2){ var rf=look(m2[1],scope); if(typeof rf==='function'){ var rid='r'+(hid++); refs[rid]=rf; el.setAttribute('data-ref',rid); } } continue; }
+      var iv=interp(v,scope);
+      if(n==='value') val=iv;
+      el.setAttribute(n,iv);
+    }
+    var kids=node.localName==='template'?node.content.childNodes:node.childNodes;
+    kids.forEach(function(c){ build(c,scope,el); });
+    if(val!==null && (tag==='input'||tag==='textarea'||tag==='select')){ el.value=val; if(tag==='textarea') el.textContent=val; }
+    parent.appendChild(el);
+  }
+  function render(){
+    scheduled=false; handlers={}; refs={}; hid=0;
+    var vals=comp.renderVals();
+    var next=document.createElement('div'); next.id='app';
+    tpl.childNodes.forEach(function(c){ build(c,[vals],next); });
+    morphdom(root,next,{
+      onBeforeElUpdated:function(from,to){
+        if(from.isEqualNode(to)) return false;
+        if(from===document.activeElement && /^(INPUT|TEXTAREA|SELECT)$/.test(from.tagName)){ to.value=from.value; }
+        if(from.tagName==='SELECT'){ from.value=to.getAttribute('value')||to.value; }
+        return true;
+      }
+    });
+    root.querySelectorAll('[data-ref]').forEach(function(el){ var f=refs[el.getAttribute('data-ref')]; if(f) f(el); });
+    root.querySelectorAll('select[value]').forEach(function(s){ if(s!==document.activeElement) s.value=s.getAttribute('value'); });
+  }
+  window.DCLogic=function DCLogic(props){ this.props=props||{}; this.state={}; };
+  DCLogic.prototype.setState=function(p){ var u=typeof p==='function'?p(this.state):p; Object.assign(this.state,u); if(!scheduled){ scheduled=true; Promise.resolve().then(render); } };
+  DCLogic.prototype.forceUpdate=function(){ render(); };
+  ['click','input','change'].forEach(function(t){
+    document.addEventListener(t,function(e){
+      var tg=e.target; if(!tg.closest) return;
+      var names=t==='input'?['input','change']:[t];
+      for(var i=0;i<names.length;i++){ var el=tg.closest('[data-on-'+names[i]+']'); if(el){ if(t==='change' && el!==tg) return; if(t==='change' && /^(INPUT|TEXTAREA)$/.test(el.tagName) && el.type!=='range') return; var f=handlers[el.getAttribute('data-on-'+names[i])]; if(f) f(e); return; } }
+    });
+  });
+  window.__mount=function(Cls){ comp=new Cls({}); render(); if(comp.componentDidMount) comp.componentDidMount(); };
+})();
+
+</script>
+<script>
+
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { cat: 'all', step: 0, tone: null, fName: '', fShade: '', fMsg: '', brushed: false, pos: 50, tint: 'caramel', lang: 'he', a11yOpen: false, stmtOpen: false, zoom: 1, hc: false, gray: false, links: false, readable: false, still: false, ang: 0, angTouched: false };
+    this.setRoot = (el) => { this.rootEl = el; };
+    this.setCanvas = (el) => {
+      if (el && el !== this.cv) { this.stopBrush(); this.cv = el; this.startBrush(); }
+    };
+  }
+  componentDidMount() {
+    this.angTimer = setInterval(() => {
+      if (!this.state.angTouched && !this.state.still) this.setState({ ang: (this.state.ang + 1) % 4 });
+    }, 2600);
+  }
+  componentWillUnmount() { this.stopBrush(); if (this.angTimer) clearInterval(this.angTimer); }
+  stopBrush() {
+    if (this.raf) cancelAnimationFrame(this.raf);
+    if (this.ro) this.ro.disconnect();
+    if (this.cv && this.handlers) {
+      this.cv.removeEventListener('pointermove', this.handlers.move);
+      this.cv.removeEventListener('pointerdown', this.handlers.move);
+      this.cv.removeEventListener('touchmove', this.handlers.touch);
+      this.cv.removeEventListener('touchstart', this.handlers.touch);
+      this.cv.removeEventListener('pointerleave', this.handlers.leave);
+    }
+    this.raf = null; this.ro = null; this.handlers = null;
+  }
+  startBrush() {
+    const cv = this.cv;
+    const ctx = cv.getContext('2d');
+    if (!ctx) return;
+    this.ctx = ctx; this.last = null; this.user = false; this.sparks = []; this.t0 = performance.now();
+    const fit = () => {
+      const r = cv.getBoundingClientRect();
+      const d = Math.min(window.devicePixelRatio || 1, 2);
+      cv.width = Math.max(1, Math.round(r.width * d));
+      cv.height = Math.max(1, Math.round(r.height * d));
+      this.d = d;
+      this.R = Math.max(60, Math.min(r.width, r.height) * 0.13) * d;
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.fillStyle = '#0E0D10';
+      ctx.fillRect(0, 0, cv.width, cv.height);
+      this.last = null;
+    };
+    fit();
+    if (window.ResizeObserver) { this.ro = new ResizeObserver(() => fit()); this.ro.observe(cv); }
+    const at = (cx, cy) => {
+      const r = cv.getBoundingClientRect();
+      this.user = true;
+      if (!this.state.brushed) this.setState({ brushed: true });
+      this.stroke((cx - r.left) * this.d, (cy - r.top) * this.d, true);
+    };
+    this.handlers = {
+      move: (e) => { if (e.pointerType !== 'touch') at(e.clientX, e.clientY); },
+      touch: (e) => { for (let i = 0; i < e.touches.length; i++) at(e.touches[i].clientX, e.touches[i].clientY); },
+      leave: () => { this.last = null; }
+    };
+    cv.addEventListener('pointermove', this.handlers.move);
+    cv.addEventListener('pointerdown', this.handlers.move);
+    cv.addEventListener('touchmove', this.handlers.touch, { passive: true });
+    cv.addEventListener('touchstart', this.handlers.touch, { passive: true });
+    cv.addEventListener('pointerleave', this.handlers.leave);
+    const loop = (now) => {
+      const w = cv.width, h = cv.height;
+      const t = now - this.t0;
+      if (!this.user && t > 500 && t < 3400) {
+        const k = (t - 500) / 2900;
+        const x = w * (0.5 + 0.34 * Math.sin(k * Math.PI * 2.2));
+        const y = h * (0.42 + 0.16 * Math.sin(k * Math.PI * 4.4));
+        this.stroke(x, y, false);
+      } else if (!this.user && t >= 3400) { this.last = null; }
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.fillStyle = 'rgba(14,13,16,0.016)';
+      ctx.fillRect(0, 0, w, h);
+      const sp = this.sparks;
+      for (let i = sp.length - 1; i >= 0; i--) {
+        const p = sp[i];
+        p.x += p.vx; p.y += p.vy; p.vy += 0.02 * this.d; p.life -= 1;
+        if (p.life <= 0) { sp.splice(i, 1); continue; }
+        ctx.fillStyle = 'rgba(246,227,200,' + (p.life / p.max).toFixed(3) + ')';
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.s * (p.life / p.max), 0, Math.PI * 2); ctx.fill();
+      }
+      this.raf = requestAnimationFrame(loop);
+    };
+    this.raf = requestAnimationFrame(loop);
+  }
+  stroke(x, y, sparkle) {
+    const ctx = this.ctx, R = this.R;
+    const from = this.last || { x: x, y: y };
+    const dist = Math.hypot(x - from.x, y - from.y);
+    const steps = Math.max(1, Math.ceil(dist / (R * 0.18)));
+    ctx.globalCompositeOperation = 'destination-out';
+    for (let i = 1; i <= steps; i++) {
+      const px = from.x + (x - from.x) * (i / steps);
+      const py = from.y + (y - from.y) * (i / steps);
+      const g = ctx.createRadialGradient(px, py, 0, px, py, R);
+      g.addColorStop(0, 'rgba(0,0,0,0.9)');
+      g.addColorStop(0.55, 'rgba(0,0,0,0.45)');
+      g.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(px, py, R, 0, Math.PI * 2); ctx.fill();
+    }
+    this.last = { x: x, y: y };
+    if (sparkle && this.sparks.length < 160) {
+      const n = Math.min(6, 1 + Math.floor(dist / 12));
+      for (let i = 0; i < n; i++) {
+        const ang = Math.random() * Math.PI * 2, sp = (0.4 + Math.random() * 1.6) * this.d;
+        const life = 30 + Math.random() * 40;
+        this.sparks.push({ x: x + Math.cos(ang) * R * 0.5, y: y + Math.sin(ang) * R * 0.5, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp - 0.6 * this.d, s: (1 + Math.random() * 2.2) * this.d, life: life, max: life });
+      }
+    }
+  }
+  renderVals() {
+    const L = this.state.lang === 'en' ? 'en' : 'he';
+    const EN = L === 'en';
+    const DICT = {"he": {"navCol": "הקולקציה", "navFind": "מצאי את הפאה שלך", "navVid": "סרטונים", "navHow": "איך מזמינים", "navContact": "צרי קשר", "h1a": "איכות", "h1b": "שמרגישה טבעית", "callNow": "התקשרי עכשיו", "marquee": "התאמה אישית ✦ ייעוץ בטלפון ✦ בלי פאנית ובלי המתנה ✦ החזרה תוך 14 יום ✦ פאה מוכנה ללבישה ✦ כל הפאות עד 5,000 ₪ ✦", "stEyebrow": "מכתב אישי", "stH1": "פאה טובה", "stH2": "לא צריכה לעלות הון", "stP1": "פאה היא משהו שלובשים כל יום, מהבוקר ועד הלילה. מגיע לך שהיא תהיה נוחה, תיראה טבעית, ותגרום לך להרגיש הכי את.", "stP2": "בגלל זה בנינו את Jo-wigs אחרת: בלי חנות יקרה ובלי פערי תיווך. מדברות איתנו בטלפון, בוחרות יחד, והפאה מגיעה מותאמת בדיוק אלייך. ואם משהו לא יצא כמו שדמיינת, אנחנו כאן כדי לסדר.", "sign": "יעל ו., Jo-wigs", "colH1": "הדגמים", "colH2": "האהובים", "price": "עד 5,000 ₪", "orderArrow": "להזמנה ←", "allShades": "כל הגוונים", "qEyebrow": "משחק קצר · 2 שאלות", "qH1": "איזו פאה", "qH2": "מחכה לך?", "qIntro": "עני על שתי שאלות ונראה לך את הדגמים שהכי מתאימים לך מתוך הקולקציה.", "qStart": "בואי נתחיל", "qBack": "→ חזרה", "qResults": "הדגמים שמתאימים לך", "qWant": "אני רוצה אחת כזו", "qAgain": "לשחק שוב", "vEyebrow": "בתנועה", "vH1": "ככה הן", "vH2": "נראות באמת", "vScroll": "גללי הצידה לעוד סרטונים ←", "whyEyebrow": "למה Jo-wigs", "whyH1": "פשוט, אישי,", "whyH2": "בלי כאב ראש", "w1h": "מותאמת בדיוק אלייך", "w1p": "צבע, אורך, צפיפות ומידה — הכול לפי מה שביקשת.", "w2h": "ייעוץ אישי בטלפון", "w2p": "שיחה אחת, בלי לצאת מהבית, וכל השאלות מקבלות תשובה.", "w3h": "החזרה תוך 14 יום", "w3p": "לא התאים? אפשר להחזיר תוך 14 יום, כל עוד לא נעשה בפאה שום שינוי והרשת לא נגזרה.", "w4h": "מחיר הוגן", "w4p": "בלי חנות ובלי פערי תיווך, ולכן כל הפאות שלנו עד 5,000 ₪.", "howH1": "שלושה צעדים,", "howH2": "שיחה אחת", "s1h": "בוחרות דגם", "s1p": "מסתכלות בקולקציה ובסרטונים, או משחקות במשחק הגוונים.", "s2h": "מתקשרות אלינו", "s2p": "בשיחה מתאימים יחד צבע, אורך ומידה.", "s3h": "הפאה בדרך אלייך", "s3p": "מגיעה מוכנה ללבישה, באיסוף או במשלוח.", "testiH": "מה הלקוחות אומרות", "testiQ": "[המלצה אמיתית של לקוחה]", "testiN": "[שם הלקוחה, עיר]", "leadEyebrow": "בלי לחכות על הקו", "leadH1": "כתבי לנו,", "leadH2": "ונחזור אלייך", "leadP": "ממלאות שני פרטים, וההודעה נפתחת אצלך בוואטסאפ מוכנה לשליחה.", "fNameL": "השם שלך", "fShadeL": "איזה גוון מעניין אותך?", "optNone": "עוד לא החלטתי", "optDark": "כהה", "optMid": "חום", "optLight": "בהיר", "fMsgL": "מה תרצי לשאול? (לא חובה)", "fSend": "שליחה בוואטסאפ", "ctaH1": "מוכנה לפאה", "ctaH2": "החדשה שלך?", "ctaP": "התקשרי או שלחי הודעה, ונחזור אלייך עם כל הפרטים.", "ctaHours": "אפשר להשאיר הודעה בכל שעה, ונחזור אלייך.", "ctaWa": "שלחי הודעה בוואטסאפ", "fMap": "מפת אתר", "fContact": "יצירת קשר", "fPhone": "טלפון:", "fWa": "וואטסאפ", "fHours": "אפשר להשאיר הודעה בכל שעה", "fInfo": "מידע", "fPrivacy": "[מדיניות פרטיות]", "fReturns": "מדיניות החזרות: 14 יום", "fRights": "כל הזכויות שמורות ל-Jo-wigs", "aTop": "Jo-wigs, לראש העמוד", "aNav": "תפריט ראשי", "aHeroVid": "פאה חומה בגוונים בתנועה", "aFilter": "סינון לפי גוון", "aGallery": "גלריית פאות", "phName": "למשל: רחל", "phMsg": "אורך, מידה, דגם שראית באתר...", "aMap": "מפת אתר", "aWa": "שלחי לנו הודעה בוואטסאפ", "aCall": "התקשרי אלינו: 053-273-7885", "skip": "דילוג לתוכן", "langBtn": "EN", "langAria": "Switch to English", "a11yOpen": "פתיחת תפריט נגישות", "a11yTitle": "תפריט נגישות", "close": "סגירה", "textSize": "גודל טקסט", "smaller": "הקטנת טקסט", "larger": "הגדלת טקסט", "reset": "איפוס", "stmt": "הצהרת נגישות", "hc": "ניגודיות גבוהה", "gray": "גווני אפור", "links": "הדגשת קישורים", "readable": "גופן קריא", "still": "עצירת אנימציות וסרטונים"}, "en": {"navCol": "Collection", "navFind": "Find your wig", "navVid": "Videos", "navHow": "How to order", "navContact": "Contact", "h1a": "Quality", "h1b": "that feels natural", "callNow": "Call now", "marquee": "Custom fit ✦ Personal phone consultation ✦ No salon, no waiting ✦ 14-day returns ✦ Ready to wear ✦ Every wig up to ₪5,000 ✦", "stEyebrow": "A personal note", "stH1": "A good wig", "stH2": "shouldn’t cost a fortune", "stP1": "A wig is something you wear every day, from morning to night. You deserve one that’s comfortable, looks natural, and makes you feel completely yourself.", "stP2": "That’s why we built Jo-wigs differently: no expensive store and no middlemen. You talk to us on the phone, we choose together, and your wig arrives fitted exactly to you. And if something isn’t quite what you imagined, we’re here to make it right.", "sign": "Yael V., Jo-wigs", "colH1": "Our most", "colH2": "loved styles", "price": "Up to ₪5,000", "orderArrow": "Order →", "allShades": "All shades", "qEyebrow": "Quick game · 2 questions", "qH1": "Which wig is", "qH2": "waiting for you?", "qIntro": "Answer two questions and we’ll show you the styles from our collection that suit you best.", "qStart": "Let’s start", "qBack": "← Back", "qResults": "Styles that suit you", "qWant": "I want one like this", "qAgain": "Play again", "vEyebrow": "In motion", "vH1": "See how they", "vH2": "really look", "vScroll": "Scroll sideways for more →", "whyEyebrow": "Why Jo-wigs", "whyH1": "Simple, personal,", "whyH2": "no hassle", "w1h": "Fitted exactly to you", "w1p": "Color, length, density and size — all just as you asked.", "w2h": "Personal phone consultation", "w2p": "One call, without leaving home, and every question answered.", "w3h": "14-day returns", "w3p": "Not right for you? Return it within 14 days, as long as the wig hasn’t been altered and the lace hasn’t been cut.", "w4h": "A fair price", "w4p": "No store and no middlemen, so every wig we sell is up to ₪5,000.", "howH1": "Three steps,", "howH2": "one call", "s1h": "Choose a style", "s1p": "Browse the collection and videos, or play the shade game.", "s2h": "Give us a call", "s2p": "Together we choose color, length and size.", "s3h": "Your wig is on its way", "s3p": "It arrives ready to wear, by pickup or delivery.", "testiH": "What our customers say", "testiQ": "[A real customer review]", "testiN": "[Customer name, city]", "leadEyebrow": "No waiting on hold", "leadH1": "Write to us,", "leadH2": "we’ll get back to you", "leadP": "Fill in two details, and the message opens in your WhatsApp, ready to send.", "fNameL": "Your name", "fShadeL": "Which shade interests you?", "optNone": "Not sure yet", "optDark": "Dark", "optMid": "Brown", "optLight": "Light", "fMsgL": "What would you like to ask? (optional)", "fSend": "Send on WhatsApp", "ctaH1": "Ready for your", "ctaH2": "new wig?", "ctaP": "Call or send a message, and we’ll get back to you with all the details.", "ctaHours": "You can leave a message any time, and we’ll get back to you.", "ctaWa": "Message us on WhatsApp", "fMap": "Site map", "fContact": "Contact", "fPhone": "Phone:", "fWa": "WhatsApp", "fHours": "Leave a message any time", "fInfo": "Information", "fPrivacy": "[Privacy policy]", "fReturns": "Returns policy: 14 days", "fRights": "All rights reserved to Jo-wigs", "aTop": "Jo-wigs, back to top", "aNav": "Main menu", "aHeroVid": "Brown wig with highlights in motion", "aFilter": "Filter by shade", "aGallery": "Wig gallery", "phName": "e.g. Rachel", "phMsg": "Length, size, a style you saw on the site...", "aMap": "Site map", "aWa": "Message us on WhatsApp", "aCall": "Call us: 053-273-7885", "skip": "Skip to content", "langBtn": "עב", "langAria": "מעבר לעברית", "a11yOpen": "Open accessibility menu", "a11yTitle": "Accessibility", "close": "Close", "textSize": "Text size", "smaller": "Smaller text", "larger": "Larger text", "reset": "Reset", "stmt": "Accessibility statement", "hc": "High contrast", "gray": "Grayscale", "links": "Highlight links", "readable": "Readable font", "still": "Stop animations and videos"}};
+    const STMT = {"he": [{"h": "", "p": "ב-Jo-wigs חשוב לנו שכל אחת תוכל להשתמש באתר בקלות ובנוחות, כולל אנשים עם מוגבלות. פעלנו להנגיש את האתר בהתאם להנחיות התקן הישראלי 5568, המבוסס על הנחיות WCAG 2.0 ברמה AA."}, {"h": "מה עשינו באתר", "p": "תפריט נגישות שמאפשר הגדלת טקסט, ניגודיות גבוהה, גווני אפור, הדגשת קישורים, גופן קריא ועצירת אנימציות וסרטונים. ניווט מלא במקלדת עם סימון ברור של המיקום, וקישור לדילוג ישיר לתוכן. טקסט חלופי לתמונות ותיאור לסרטונים, מבנה כותרות מסודר, ניגודיות צבעים מספקת, ותמיכה בעברית ובאנגלית."}, {"h": "מגבלות ידועות", "p": "הסרטונים באתר מציגים את הפאות בתנועה ואין בהם דיבור, ולכן אין בהם כתוביות. אם נתקלת בחלק באתר שלא נגיש מספיק, נשמח לשמוע ולתקן במהירות."}, {"h": "רכזת נגישות", "p": "יעל ו. · טלפון ווואטסאפ: 053-273-7885 · אפשר להשאיר הודעה בכל שעה, ונחזור אלייך."}, {"h": "", "p": "עדכון אחרון של ההצהרה: דצמבר 2026."}], "en": [{"h": "", "p": "At Jo-wigs, we want everyone to be able to use our website easily and comfortably, including people with disabilities. We have worked to make the site accessible in line with Israeli Standard 5568, which is based on WCAG 2.0 at level AA."}, {"h": "What we have done", "p": "An accessibility menu for larger text, high contrast, grayscale, highlighted links, a readable font, and stopping animations and videos. Full keyboard navigation with a clear focus indicator, and a skip-to-content link. Alternative text for images and descriptions for videos, a clear heading structure, sufficient color contrast, and support for Hebrew and English."}, {"h": "Known limitations", "p": "The videos on the site show the wigs in motion and contain no speech, so they have no captions. If you find any part of the site that is not accessible enough, please let us know and we will fix it quickly."}, {"h": "Accessibility coordinator", "p": "Yael V. · Phone and WhatsApp: 053-273-7885 · You can leave a message any time and we will get back to you."}, {"h": "", "p": "Statement last updated: December 2026."}]};
+    const NAMES_EN = {"Jo 01": "Chocolate with highlights", "Jo 02": "Caramel, dark root", "Jo 03": "Caramel with highlights", "Jo 04": "Mocha with highlights", "Jo 05": "Honey with highlights", "Jo 06": "Ash brown with highlights", "Jo 07": "Brown with light ends", "Jo 08": "Blonde, dark root", "Jo 09": "Light ash", "Jo 10": "Dark brown with highlights", "Jo 11": "Natural brown with highlights", "Jo 12": "Short ash blonde", "Jo 13": "Dark brown", "Jo 14": "Light caramel", "Jo 15": "Black"};
+    const t = DICT[L];
+    const cat = this.state.cat;
+    const step = this.state.step;
+    const cats = [
+      { id: 'all', label: EN ? 'All' : 'הכל' },
+      { id: 'dark', label: EN ? 'Dark' : 'כהות' },
+      { id: 'mid', label: EN ? 'Brown' : 'חומות' },
+      { id: 'light', label: EN ? 'Light' : 'בהירות' }
+    ];
+    const featured = [
+      { code: 'Jo 01', name: 'שוקולד בגוונים', cat: 'dark', img: 'assets/jo01.jpg' },
+      { code: 'Jo 02', name: 'קרמל עם שורש כהה', cat: 'mid', img: 'assets/jo02.jpg' },
+      { code: 'Jo 03', name: 'קרמל בגוונים', cat: 'mid', img: 'assets/jo03.jpg' },
+      { code: 'Jo 04', name: 'מוקה בגוונים', cat: 'mid', img: 'assets/jo04.jpg' },
+      { code: 'Jo 05', name: 'דבש בגוונים', cat: 'mid', img: 'assets/jo05.jpg' }
+    ];
+    const swatches = [
+      { code: 'Jo 06', name: 'חום אפרפר בגוונים', cat: 'mid', img: 'data:image/jpeg;base64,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' },
+      { code: 'Jo 07', name: 'חום עם קצוות בהירים', cat: 'mid', img: 'data:image/jpeg;base64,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' },
+      { code: 'Jo 08', name: 'בלונד עם שורש כהה', cat: 'light', img: 'data:image/jpeg;base64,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' },
+      { code: 'Jo 09', name: 'אפר בהיר', cat: 'light', img: 'data:image/jpeg;base64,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' },
+      { code: 'Jo 10', name: 'חום כהה עם גוונים', cat: 'dark', img: 'data:image/jpeg;base64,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' },
+      { code: 'Jo 11', name: 'חום טבעי בגוונים', cat: 'mid', img: 'data:image/jpeg;base64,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' },
+      { code: 'Jo 12', name: 'בלונד אפרפר קצר', cat: 'light', img: 'data:image/jpeg;base64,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' },
+      { code: 'Jo 13', name: 'חום כהה', cat: 'dark', img: 'data:image/jpeg;base64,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' },
+      { code: 'Jo 14', name: 'קרמל בהיר', cat: 'light', img: 'data:image/jpeg;base64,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' },
+      { code: 'Jo 15', name: 'שחור', cat: 'dark', img: 'data:image/jpeg;base64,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' }
+    ];
+    const loc = (i) => ({ ...i, name: EN ? (NAMES_EN[i.code] || i.name) : i.name });
+    featured.forEach((i, n) => { featured[n] = loc(i); });
+    swatches.forEach((i, n) => { swatches[n] = loc(i); });
+    const wigWord = EN ? 'Wig: ' : 'פאה ';
+    const keep = (i) => cat === 'all' || i.cat === cat;
+    const f = featured.filter(keep).map((i) => ({ ...i, alt: wigWord + i.name }));
+    const all = swatches.concat(featured);
+    const isMulti = (n) => /גוונים|שורש|קצוות|highlight|root|ends/i.test(n);
+    const toneOpts = [
+      { id: 'dark', label: EN ? 'Dark' : 'כהה', hint: EN ? 'Black, chocolate, deep brown' : 'שחור, שוקולד, חום עמוק', swatch: 'radial-gradient(circle at 35% 30%, #5A4232, #1C1410)' },
+      { id: 'mid', label: EN ? 'Brown' : 'חום', hint: EN ? 'Caramel, mocha, honey' : 'קרמל, מוקה, דבש', swatch: 'radial-gradient(circle at 35% 30%, #B08158, #5E4029)' },
+      { id: 'light', label: EN ? 'Light' : 'בהיר', hint: EN ? 'Blonde, ash, light caramel' : 'בלונד, אפר, קרמל בהיר', swatch: 'radial-gradient(circle at 35% 30%, #F0DCBC, #A9875F)' }
+    ];
+    const styleOpts = [
+      { id: 'multi', label: EN ? 'With highlights' : 'עם גוונים', hint: EN ? 'Highlights, dark root, color play' : 'הבהרות, שורש כהה, משחקי צבע', swatch: 'linear-gradient(135deg, #4A3325 0%, #C7A27A 45%, #4A3325 60%, #D9BC97 100%)' },
+      { id: 'solid', label: EN ? 'Single color' : 'צבע אחיד', hint: EN ? 'Clean, natural and classic' : 'נקי, טבעי וקלאסי', swatch: 'radial-gradient(circle at 35% 30%, #8A6446, #3E2A1C)' }
+    ];
+    let options = [];
+    let qTitle = '';
+    if (step === 1) {
+      qTitle = EN ? 'Which shade do you love?' : 'איזה גוון את אוהבת?';
+      options = toneOpts.map((o) => ({ ...o, pick: () => this.setState({ step: 2, tone: o.id }) }));
+    }
+    if (step === 2) {
+      qTitle = EN ? 'And which style?' : 'ומה הסגנון?';
+      options = styleOpts.map((o) => ({ ...o, pick: () => this.setState({ step: 3, style: o.id }) }));
+    }
+    let results = [];
+    if (step === 3) {
+      const byTone = all.filter((i) => i.cat === this.state.tone);
+      const wantMulti = this.state.style === 'multi';
+      const exact = byTone.filter((i) => isMulti(i.name) === wantMulti);
+      const rest = byTone.filter((i) => isMulti(i.name) !== wantMulti);
+      results = exact.concat(rest).slice(0, 3).map((i) => ({ ...i, alt: wigWord + i.name }));
+    }
+    const dots = [1, 2, 3].map((n) => ({
+      w: step === n ? '42px' : '14px',
+      bg: step >= n ? '#D8B48A' : '#3A3540'
+    }));
+    const st = this.state;
+    const shadeWord = { dark: EN ? 'dark' : 'כהה', mid: EN ? 'brown' : 'חום', light: EN ? 'light' : 'בהיר' }[st.fShade] || '';
+    const waText = EN
+      ? 'Hi Jo-wigs! ' + (st.fName ? 'My name is ' + st.fName + '. ' : '') + 'I’d like details about a wig' + (shadeWord ? ' in a ' + shadeWord + ' shade' : '') + '.' + (st.fMsg ? ' ' + st.fMsg : '')
+      : 'שלום Jo-wigs! ' + (st.fName ? 'קוראים לי ' + st.fName + '. ' : '') + 'אשמח לפרטים על פאה' + (shadeWord ? ' בגוון ' + shadeWord : '') + '.' + (st.fMsg ? ' ' + st.fMsg : '');
+    const gal = all.map((i) => ({ img: i.img }));
+    const tintList = [
+      { id: 'black', label: 'שחור', dot: '#16110F', f: 'brightness(.55) contrast(1.25) saturate(.5)' },
+      { id: 'choco', label: 'שוקולד', dot: '#4A2F22', f: 'sepia(.35) saturate(1.4) brightness(.9) contrast(1.05)' },
+      { id: 'caramel', label: 'קרמל', dot: '#A8754A', f: 'sepia(.65) saturate(1.9) brightness(1.35) hue-rotate(-8deg)' },
+      { id: 'honey', label: 'בלונד דבש', dot: '#D2A86E', f: 'sepia(.75) saturate(1.6) brightness(1.8) contrast(.85)' },
+      { id: 'ash', label: 'אפר', dot: '#B9AFA4', f: 'grayscale(.85) brightness(1.7) contrast(.8)' }
+    ];
+    const curTint = tintList.find((t) => t.id === this.state.tint) || tintList[2];
+    const angList = [
+      { src: 'assets/model-front.webp', he: 'חזית', en: 'Front' },
+      { src: 'assets/model-three-quarter.webp', he: 'חצי פרופיל', en: 'Three-quarter' },
+      { src: 'assets/model-side.webp', he: 'צד', en: 'Side' },
+      { src: 'assets/model-back.webp', he: 'מאחור', en: 'Back' }
+    ];
+    const reels = [
+      { src: 'assets/wig-brown-highlights.mp4', label: EN ? 'Brown with highlights' : 'חום עם הבהרות' },
+      { src: 'assets/wig-blonde-bob.mp4', label: EN ? 'Blonde bob' : 'בלונד בגזרת קארה' },
+      { src: 'assets/wig-honey.mp4', label: EN ? 'Honey with highlights' : 'דבש בגוונים' },
+      { src: 'assets/wig-long-brown.mp4', label: EN ? 'Long brown with highlights' : 'חום ארוך עם הבהרות' },
+      { src: 'assets/wig-brown-to-blonde.mp4', label: EN ? 'Brown to blonde' : 'חום שמתבהר לבלונד' },
+      { src: 'assets/wig-ash-blonde.mp4', label: EN ? 'Long ash blonde' : 'בלונד אפרפר ארוך' },
+      { src: 'assets/wig-brown-streaks.mp4', label: EN ? 'Brown with streaks' : 'חום עם פסי הבהרה' }
+    ];
+    return {
+      chips: cats.map((c) => ({
+        label: c.label,
+        pressed: c.id === cat ? 'true' : 'false',
+        bg: c.id === cat ? '#D8B48A' : 'transparent',
+        fg: c.id === cat ? '#0E0D10' : '#E9E2DA',
+        pick: () => this.setState({ cat: c.id })
+      })),
+      featured: f,
+      hasFeatured: f.length > 0,
+      swatches: swatches.filter(keep).map((i) => ({ ...i, alt: wigWord + i.name + (EN ? ', order' : ', להזמנה') })),
+      stepIntro: step === 0,
+      stepQ: step === 1 || step === 2,
+      stepResult: step === 3,
+      qTitle: qTitle,
+      options: options,
+      results: results,
+      dots: dots,
+      start: () => this.setState({ step: 1 }),
+      back: () => this.setState({ step: step - 1 }),
+      restart: () => this.setState({ step: 1, tone: null, style: null }),
+      reels: reels,
+      a: EN ? { eyebrow: 'From every angle', h1: 'See it', h2: 'from every side', p: 'Drag across the photo or tap an angle, and see how the wig falls from the front, the side and the back.', groupAria: 'Choose an angle', rangeAria: 'Drag to turn the model', drag: 'Drag to turn' }
+            : { eyebrow: 'מכל זווית', h1: 'רואות אותה', h2: 'מכל כיוון', p: 'גררי על התמונה או לחצי על זווית, וראי איך הפאה נופלת מקדימה, מהצד ומאחור.', groupAria: 'בחירת זווית', rangeAria: 'גררי כדי לסובב את הדוגמנית', drag: 'גררי כדי לסובב' },
+      angImgs: angList.map((g, i) => ({ src: g.src, alt: (EN ? 'Model wearing the wig, ' : 'דוגמנית עם הפאה, ') + g[L], op: i === st.ang ? '1' : '0', sc: i === st.ang ? '1' : '1.04' })),
+      angBtns: angList.map((g, i) => ({
+        label: g[L], pressed: i === st.ang ? 'true' : 'false',
+        bg: i === st.ang ? '#D8B48A' : 'transparent', fg: i === st.ang ? '#0E0D10' : '#E9E2DA', border: i === st.ang ? '#D8B48A' : '#3A3540',
+        pick: () => this.setState({ ang: i, angTouched: true })
+      })),
+      angVal: st.ang * 33,
+      angLabel: angList[st.ang][L],
+      setAng: (e) => this.setState({ ang: Math.min(3, Math.floor(Number(e.target.value) / 25)), angTouched: true }),
+      t: t,
+      dir: EN ? 'ltr' : 'rtl',
+      lang: L,
+      toggleLang: () => this.setState({ lang: EN ? 'he' : 'en' }),
+      setRoot: this.setRoot,
+      rootClass: [st.hc ? 'jw-hc' : '', st.gray ? 'jw-gray' : '', st.links ? 'jw-links' : '', st.readable ? 'jw-readable' : '', st.still ? 'jw-still' : ''].join(' ').trim(),
+      zoom: String(st.zoom),
+      zoomPct: Math.round(st.zoom * 100) + '%',
+      zoomIn: () => this.setState({ zoom: Math.min(1.5, Math.round((st.zoom + 0.1) * 10) / 10) }),
+      zoomOut: () => this.setState({ zoom: Math.max(1, Math.round((st.zoom - 0.1) * 10) / 10) }),
+      a11yOpen: st.a11yOpen,
+      a11yExpanded: st.a11yOpen ? 'true' : 'false',
+      toggleA11y: () => this.setState({ a11yOpen: !st.a11yOpen }),
+      a11yOpts: ['hc', 'gray', 'links', 'readable', 'still'].map((k) => ({
+        label: t[k],
+        pressed: st[k] ? 'true' : 'false',
+        bg: st[k] ? 'rgba(216,180,138,.16)' : 'transparent',
+        border: st[k] ? '#D8B48A' : '#2B2830',
+        track: st[k] ? '#2E7D4F' : '#3A3540',
+        knobSide: (st[k] ? !EN : EN) ? 'left' : 'right',
+        pick: () => {
+          const v = !st[k];
+          this.setState({ [k]: v });
+          if (k === 'still' && this.rootEl) {
+            this.rootEl.querySelectorAll('video').forEach((vid) => { try { if (v) { vid.pause(); } else { vid.play(); } } catch (e) {} });
+          }
+        }
+      })),
+      resetA11y: () => {
+        if (st.still && this.rootEl) this.rootEl.querySelectorAll('video').forEach((vid) => { try { vid.play(); } catch (e) {} });
+        this.setState({ zoom: 1, hc: false, gray: false, links: false, readable: false, still: false });
+      },
+      stmtOpen: st.stmtOpen,
+      openStmt: () => this.setState({ stmtOpen: true, a11yOpen: false }),
+      closeStmt: () => this.setState({ stmtOpen: false }),
+      stmtBlocks: STMT[L].map((b) => ({ ...b, hasH: !!b.h })),
+      tints: tintList.map((t) => ({
+        label: t.label, dot: t.dot,
+        pressed: t.id === this.state.tint ? 'true' : 'false',
+        bg: t.id === this.state.tint ? 'rgba(216,180,138,.18)' : 'transparent',
+        border: t.id === this.state.tint ? '#D8B48A' : '#3A3540',
+        pick: () => this.setState({ tint: t.id })
+      })),
+      tintName: curTint.label,
+      tintFilter: curTint.f,
+      pos: this.state.pos,
+      cut: this.state.pos + '%',
+      setPos: (e) => this.setState({ pos: Number(e.target.value) }),
+      setCanvas: this.setCanvas,
+      showHint: !this.state.brushed,
+      galleryA: gal.concat(gal),
+      galleryB: gal.slice().reverse().concat(gal.slice().reverse()),
+      fName: st.fName,
+      fShade: st.fShade,
+      fMsg: st.fMsg,
+      setName: (e) => this.setState({ fName: e.target.value }),
+      setShade: (e) => this.setState({ fShade: e.target.value }),
+      setMsg: (e) => this.setState({ fMsg: e.target.value }),
+      waLink: 'https://wa.me/972532737885?text=' + encodeURIComponent(waText)
+    };
+  }
+}
+
+window.__mount(Component);
+</script>
+</body>
+</html>
